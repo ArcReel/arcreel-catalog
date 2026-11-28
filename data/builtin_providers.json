@@ -768,7 +768,14 @@
       {
         "api_model_name": "kling-4.0",
         "entry": "kuaishou/kling-4.0",
+        "media_type": "video",
         "endpoint": "kling-video-model-path"
+      },
+      {
+        "api_model_name": "kling-4.0",
+        "entry": "kuaishou/kling-4.0",
+        "media_type": "image",
+        "endpoint": "kling-image-model-path"
       },
       {
         "api_model_name": "kling-4.0-flash",
