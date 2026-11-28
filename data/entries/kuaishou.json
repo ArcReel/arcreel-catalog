@@ -84,6 +84,67 @@
   },
   {
     "maker": "kuaishou",
+    "name": "kling-4.0",
+    "media_type": "image",
+    "display_name": "可灵图像 4.0",
+    "release_date": "2026-11-17",
+    "facts": {
+      "text_to_image": true,
+      "image_to_image": true,
+      "resolutions": [
+        "2K",
+        "4K",
+        "8K"
+      ],
+      "max_reference_images": 10
+    },
+    "price": {
+      "currency": "CNY",
+      "meters": [
+        {
+          "meter": "output_images",
+          "dims": [
+            "resolution"
+          ],
+          "rows": [
+            {
+              "when": {
+                "resolution": "2K"
+              },
+              "price": 0.4
+            },
+            {
+              "when": {
+                "resolution": "4K"
+              },
+              "price": 0.6
+            },
+            {
+              "when": {
+                "resolution": "8K"
+              },
+              "price": 1.0
+            }
+          ],
+          "defaults": {
+            "resolution": "2K"
+          }
+        },
+        {
+          "meter": "input_images",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 0.02
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "maker": "kuaishou",
     "name": "kling-4.0-flash",
     "media_type": "video",
     "display_name": "可灵 4.0 Flash",
