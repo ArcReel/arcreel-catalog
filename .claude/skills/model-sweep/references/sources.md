@@ -55,6 +55,7 @@
 - 新发布模型：https://help.aliyun.com/zh/model-studio/newly-released-models
 - 第三方媒体接口：[PixVerse 文生视频](https://help.aliyun.com/zh/model-studio/pixverse-text-to-video-api-reference)、[PixVerse 图生视频](https://help.aliyun.com/zh/model-studio/pixverse-image-to-video-api-reference)、[Vidu 图像生成](https://help.aliyun.com/zh/model-studio/vidu-image-generation-api-reference)
 - 定价：https://help.aliyun.com/zh/model-studio/model-pricing（WebFetch 会截断正文，用 `curl` 读原文）
+- 上下文缓存计价：https://help.aliyun.com/zh/model-studio/context-cache（注意型号级例外，仅控制台公开的价格不写入）
 
 ## minimax
 
