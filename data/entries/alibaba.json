@@ -2071,5 +2071,91 @@
         }
       ]
     }
+  },
+  {
+    "maker": "alibaba",
+    "name": "qwen3.8-max",
+    "media_type": "text",
+    "display_name": "Qwen3.8 Max",
+    "context_length": 1000000,
+    "release_date": "2026-08-03",
+    "facts": {
+      "image_input": true,
+      "structured_output": true,
+      "max_output_tokens": 131072
+    },
+    "price": {
+      "currency": "CNY",
+      "meters": [
+        {
+          "meter": "uncached_input_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 12
+            }
+          ]
+        },
+        {
+          "meter": "cache_write_5m_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 15
+            }
+          ]
+        },
+        {
+          "meter": "output_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 36
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "maker": "alibaba",
+    "name": "qwen4-max",
+    "media_type": "text",
+    "display_name": "Qwen4 Max",
+    "context_length": 1000000,
+    "release_date": "2026-11-16",
+    "facts": {
+      "image_input": true,
+      "structured_output": true,
+      "max_output_tokens": 262144
+    },
+    "price": {
+      "currency": "CNY",
+      "meters": [
+        {
+          "meter": "uncached_input_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 10
+            }
+          ]
+        },
+        {
+          "meter": "output_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 30
+            }
+          ]
+        }
+      ]
+    }
   }
 ]
