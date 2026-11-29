@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-11-29T01:26:55Z",
+  "dataset_version": "2026-11-29T01:35:08Z",
   "entries": [
     {
       "maker": "agnes",
@@ -2511,6 +2511,41 @@
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 131072
+      },
+      "price": {
+        "currency": "CNY",
+        "meters": [
+          {
+            "meter": "uncached_input_tokens",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 12
+              }
+            ]
+          },
+          {
+            "meter": "cache_write_5m_tokens",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 15
+              }
+            ]
+          },
+          {
+            "meter": "output_tokens",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 36
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2540,6 +2575,31 @@
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 262144
+      },
+      "price": {
+        "currency": "CNY",
+        "meters": [
+          {
+            "meter": "uncached_input_tokens",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 10
+              }
+            ]
+          },
+          {
+            "meter": "output_tokens",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 30
+              }
+            ]
+          }
+        ]
       }
     },
     {
