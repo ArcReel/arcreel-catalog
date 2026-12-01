@@ -1527,5 +1527,121 @@
         }
       ]
     }
+  },
+  {
+    "maker": "google",
+    "name": "gemini-4-argon",
+    "media_type": "text",
+    "display_name": "Gemini 4 Argon",
+    "context_length": 1048576,
+    "release_date": "2026-10-13",
+    "facts": {
+      "image_input": true,
+      "structured_output": true,
+      "max_output_tokens": 65536
+    },
+    "price": {
+      "currency": "USD",
+      "meters": [
+        {
+          "meter": "uncached_input_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 4.0
+            }
+          ]
+        },
+        {
+          "meter": "cache_read_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 0.2
+            }
+          ]
+        },
+        {
+          "meter": "output_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 20.0
+            }
+          ]
+        },
+        {
+          "meter": "audio_input_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 4.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "maker": "google",
+    "name": "gemini-4-carbon",
+    "media_type": "text",
+    "display_name": "Gemini 4 Carbon",
+    "context_length": 1048576,
+    "release_date": "2026-11-10",
+    "facts": {
+      "image_input": true,
+      "structured_output": true,
+      "max_output_tokens": 65536
+    },
+    "price": {
+      "currency": "USD",
+      "meters": [
+        {
+          "meter": "uncached_input_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 4.0
+            }
+          ]
+        },
+        {
+          "meter": "cache_read_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 0.2
+            }
+          ]
+        },
+        {
+          "meter": "output_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 20.0
+            }
+          ]
+        },
+        {
+          "meter": "audio_input_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 4.0
+            }
+          ]
+        }
+      ]
+    }
   }
 ]
