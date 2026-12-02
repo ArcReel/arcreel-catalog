@@ -2711,13 +2711,13 @@
               "when": {
                 "context_tier": 0
               },
-              "price": 4.0
+              "price": 5.0
             },
             {
               "when": {
                 "context_tier": 272000
               },
-              "price": 8.0
+              "price": 10.0
             }
           ]
         },
@@ -2731,13 +2731,13 @@
               "when": {
                 "context_tier": 0
               },
-              "price": 0.4
+              "price": 0.5
             },
             {
               "when": {
                 "context_tier": 272000
               },
-              "price": 0.8
+              "price": 1.0
             }
           ]
         },
@@ -2751,13 +2751,13 @@
               "when": {
                 "context_tier": 0
               },
-              "price": 5.0
+              "price": 6.25
             },
             {
               "when": {
                 "context_tier": 272000
               },
-              "price": 10.0
+              "price": 12.5
             }
           ]
         },
@@ -2771,13 +2771,13 @@
               "when": {
                 "context_tier": 0
               },
-              "price": 20.0
+              "price": 30.0
             },
             {
               "when": {
                 "context_tier": 272000
               },
-              "price": 30.0
+              "price": 45.0
             }
           ]
         }
