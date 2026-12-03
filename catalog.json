@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-03T01:33:27Z",
+  "dataset_version": "2026-12-03T04:44:34Z",
   "entries": [
     {
       "maker": "agnes",
@@ -20113,6 +20113,30 @@
     "dashscope": {
       "models": [
         {
+          "api_model_name": "qwen-plus",
+          "entry": "alibaba/qwen-plus",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "qwen3-max",
+          "entry": "alibaba/qwen3-max",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "qwen3.8-flash",
+          "entry": "alibaba/qwen3.8-flash",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "qwen-long",
+          "entry": "alibaba/qwen-long",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
           "api_model_name": "qwen-image-2.0",
           "entry": "alibaba/qwen-image-2.0",
           "endpoint": "dashscope-qwen-image"
@@ -20227,6 +20251,18 @@
           "min_app_version": "0.35.1"
         },
         {
+          "api_model_name": "qwen3.6-max-preview",
+          "entry": "alibaba/qwen3.6-max-preview",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "MiniMax-M2.5",
+          "entry": "minimax/MiniMax-M2.5",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
           "api_model_name": "qwen-audio-3.1-tts-flash",
           "entry": "alibaba/qwen-audio-3.1-tts-flash",
           "endpoint": "dashscope-speech-synthesizer",
@@ -20249,9 +20285,118 @@
           "entry": "alibaba/qwen-audio-3.0-tts-plus",
           "endpoint": "dashscope-speech-synthesizer",
           "min_app_version": "0.35.1"
+        },
+        {
+          "api_model_name": "qwen3.5-flash",
+          "entry": "alibaba/qwen3.5-flash",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "qwen3.5-plus",
+          "entry": "alibaba/qwen3.5-plus",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "qwen3.6-flash",
+          "entry": "alibaba/qwen3.6-flash",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "qwen3.6-plus",
+          "entry": "alibaba/qwen3.6-plus",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "qwen3.7-flash",
+          "entry": "alibaba/qwen3.7-flash",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "qwen3.7-max",
+          "entry": "alibaba/qwen3.7-max",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "qwen3.7-plus",
+          "entry": "alibaba/qwen3.7-plus",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "qwen3.8-max",
+          "entry": "alibaba/qwen3.8-max",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "qwen4-max",
+          "entry": "alibaba/qwen4-max",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "deepseek-v4.1-flash",
+          "entry": "deepseek/deepseek-flash",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "glm-5.3",
+          "entry": "zhipu/glm-5.3",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "kimi-k2.6",
+          "entry": "moonshot/kimi-k2.6",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "glm-5",
+          "entry": "zhipu/glm-5",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "kimi-k3",
+          "entry": "moonshot/kimi-k3",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "deepseek-v4-pro",
+          "entry": "deepseek/deepseek-v4-pro",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "kimi-k3.1-pro",
+          "entry": "moonshot/kimi-k3.1-pro",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "glm-5.2",
+          "entry": "zhipu/glm-5.2",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "glm-5.1",
+          "entry": "zhipu/glm-5.1",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
         }
       ],
       "defaults": {
+        "text": "qwen3.8-flash",
         "image": "qwen-image-2.1-pro",
         "video": "happyhorse-1.1-i2v",
         "audio": "qwen3-tts-flash"
@@ -20389,6 +20534,13 @@
           "media_type": "video",
           "endpoint": "kling-video-model-path",
           "min_app_version": "0.35.1"
+        },
+        {
+          "api_model_name": "kling-4.0",
+          "entry": "kuaishou/kling-4.0",
+          "media_type": "image",
+          "endpoint": "kling-image-model-path",
+          "min_app_version": "0.38.1"
         },
         {
           "api_model_name": "kling-4.0-flash",
