@@ -1,6 +1,53 @@
 [
   {
     "maker": "minimax",
+    "name": "MiniMax-M4",
+    "media_type": "text",
+    "display_name": "MiniMax M4",
+    "context_length": 1000000,
+    "release_date": "2026-12-03",
+    "facts": {
+      "image_input": true,
+      "structured_output": false
+    },
+    "price": {
+      "currency": "CNY",
+      "meters": [
+        {
+          "meter": "uncached_input_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 5.0
+            }
+          ]
+        },
+        {
+          "meter": "cache_read_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 0.3
+            }
+          ]
+        },
+        {
+          "meter": "output_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 20.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "maker": "minimax",
     "name": "MiniMax-M2.7",
     "media_type": "text",
     "display_name": "MiniMax M2.7",
