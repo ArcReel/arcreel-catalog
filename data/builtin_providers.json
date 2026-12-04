@@ -637,6 +637,21 @@
         "api_model_name": "qwen-audio-3.0-tts-plus",
         "entry": "alibaba/qwen-audio-3.0-tts-plus",
         "endpoint": "dashscope-speech-synthesizer"
+      },
+      {
+        "api_model_name": "vidu/viduq3.1-fast_reference2image",
+        "entry": "shengshu/viduq3.1-fast_reference2image",
+        "endpoint": "dashscope-vidu-image"
+      },
+      {
+        "api_model_name": "pixverse/pixverse-v6-max-t2v",
+        "entry": "pixverse/pixverse-v6-max-t2v",
+        "endpoint": "dashscope-pixverse-video"
+      },
+      {
+        "api_model_name": "pixverse/pixverse-v6-max-it2v",
+        "entry": "pixverse/pixverse-v6-max-it2v",
+        "endpoint": "dashscope-pixverse-video"
       }
     ],
     "defaults": {

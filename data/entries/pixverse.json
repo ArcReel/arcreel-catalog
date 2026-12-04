@@ -1,0 +1,224 @@
+[
+  {
+    "maker": "pixverse",
+    "name": "pixverse-v6-max-t2v",
+    "media_type": "video",
+    "display_name": "PixVerse V6 Max 文生视频",
+    "release_date": "2026-11-18",
+    "facts": {
+      "durations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "resolutions": [
+        "360p",
+        "540p",
+        "720p",
+        "1080p"
+      ],
+      "max_reference_images": 0,
+      "text_to_video": true,
+      "first_frame": false,
+      "last_frame": false,
+      "reference_audio": false
+    },
+    "price": {
+      "currency": "CNY",
+      "meters": [
+        {
+          "meter": "output_seconds",
+          "dims": [
+            "resolution",
+            "audio"
+          ],
+          "rows": [
+            {
+              "when": {
+                "resolution": "360p",
+                "audio": true
+              },
+              "price": 0.27
+            },
+            {
+              "when": {
+                "resolution": "540p",
+                "audio": true
+              },
+              "price": 0.33
+            },
+            {
+              "when": {
+                "resolution": "720p",
+                "audio": true
+              },
+              "price": 0.44
+            },
+            {
+              "when": {
+                "resolution": "1080p",
+                "audio": true
+              },
+              "price": 0.83
+            },
+            {
+              "when": {
+                "resolution": "360p",
+                "audio": false
+              },
+              "price": 0.18
+            },
+            {
+              "when": {
+                "resolution": "540p",
+                "audio": false
+              },
+              "price": 0.27
+            },
+            {
+              "when": {
+                "resolution": "720p",
+                "audio": false
+              },
+              "price": 0.33
+            },
+            {
+              "when": {
+                "resolution": "1080p",
+                "audio": false
+              },
+              "price": 0.65
+            }
+          ],
+          "defaults": {
+            "resolution": "720p",
+            "audio": false
+          }
+        }
+      ]
+    }
+  },
+  {
+    "maker": "pixverse",
+    "name": "pixverse-v6-max-it2v",
+    "media_type": "video",
+    "display_name": "PixVerse V6 Max 图生视频",
+    "release_date": "2026-11-18",
+    "facts": {
+      "durations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "resolutions": [
+        "360p",
+        "540p",
+        "720p",
+        "1080p"
+      ],
+      "max_reference_images": 0,
+      "text_to_video": false,
+      "first_frame": true,
+      "last_frame": false,
+      "reference_audio": false
+    },
+    "price": {
+      "currency": "CNY",
+      "meters": [
+        {
+          "meter": "output_seconds",
+          "dims": [
+            "resolution",
+            "audio"
+          ],
+          "rows": [
+            {
+              "when": {
+                "resolution": "360p",
+                "audio": true
+              },
+              "price": 0.27
+            },
+            {
+              "when": {
+                "resolution": "540p",
+                "audio": true
+              },
+              "price": 0.33
+            },
+            {
+              "when": {
+                "resolution": "720p",
+                "audio": true
+              },
+              "price": 0.44
+            },
+            {
+              "when": {
+                "resolution": "1080p",
+                "audio": true
+              },
+              "price": 0.83
+            },
+            {
+              "when": {
+                "resolution": "360p",
+                "audio": false
+              },
+              "price": 0.18
+            },
+            {
+              "when": {
+                "resolution": "540p",
+                "audio": false
+              },
+              "price": 0.27
+            },
+            {
+              "when": {
+                "resolution": "720p",
+                "audio": false
+              },
+              "price": 0.33
+            },
+            {
+              "when": {
+                "resolution": "1080p",
+                "audio": false
+              },
+              "price": 0.65
+            }
+          ],
+          "defaults": {
+            "resolution": "720p",
+            "audio": false
+          }
+        }
+      ]
+    }
+  }
+]

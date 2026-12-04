@@ -1814,5 +1814,56 @@
         }
       ]
     }
+  },
+  {
+    "maker": "shengshu",
+    "name": "viduq3.1-fast_reference2image",
+    "media_type": "image",
+    "display_name": "Vidu Q3.1 Fast 图像生成",
+    "release_date": "2026-11-18",
+    "facts": {
+      "text_to_image": true,
+      "image_to_image": true,
+      "resolutions": [
+        "1K",
+        "2K",
+        "4K"
+      ],
+      "max_reference_images": 14
+    },
+    "price": {
+      "currency": "CNY",
+      "meters": [
+        {
+          "meter": "output_images",
+          "dims": [
+            "resolution"
+          ],
+          "rows": [
+            {
+              "when": {
+                "resolution": "1K"
+              },
+              "price": 0.25
+            },
+            {
+              "when": {
+                "resolution": "2K"
+              },
+              "price": 0.34375
+            },
+            {
+              "when": {
+                "resolution": "4K"
+              },
+              "price": 0.71875
+            }
+          ],
+          "defaults": {
+            "resolution": "1K"
+          }
+        }
+      ]
+    }
   }
 ]
