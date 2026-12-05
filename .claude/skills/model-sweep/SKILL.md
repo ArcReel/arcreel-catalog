@@ -101,7 +101,7 @@ disable-model-invocation: true
 - 出错后难以回退。
 - 改掉已有的默认模型或新增默认模型（退役替换除外），见「默认模型与清单」。
 
-在 ArcReel 发现的其他缺陷（例如内置调用端点推荐的模型已下线），按 ArcReel 仓库 `docs/agents/escalation.md`「范围外的真缺陷」处理。
+在 ArcReel 发现的其他缺陷（例如内置调用端点推荐的模型已下线），按 ArcReel 仓库 `.agents/skills/escalation/SKILL.md`「范围外的真缺陷」处理。
 
 ## 4. 验证
 
