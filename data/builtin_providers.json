@@ -165,6 +165,10 @@
     ],
     "models": [
       {
+        "api_model_name": "glm-5-4-261123",
+        "entry": "zhipu/glm-5.4"
+      },
+      {
         "api_model_name": "doubao-seed-2-1-lite-260915",
         "entry": "bytedance/doubao-seed-2.1-lite"
       },
