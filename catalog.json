@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-05T01:26:59Z",
+  "dataset_version": "2026-12-05T01:34:22Z",
   "entries": [
     {
       "maker": "agnes",
@@ -19885,6 +19885,11 @@
     },
     "ark": {
       "models": [
+        {
+          "api_model_name": "glm-5-4-261123",
+          "entry": "zhipu/glm-5.4",
+          "endpoint": "ark-chat"
+        },
         {
           "api_model_name": "doubao-seed-2-1-lite-260915",
           "entry": "bytedance/doubao-seed-2.1-lite",
