@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-05T01:34:22Z",
+  "dataset_version": "2026-12-06T01:27:00Z",
   "entries": [
     {
       "maker": "agnes",
@@ -3152,8 +3152,8 @@
       "aliases": [
         "anthropic-claude-fable-5.1",
         "databricks-claude-fable-5-1",
-        "global.anthropic.claude-fable-5-1",
-        "us.anthropic.claude-fable-5-1"
+        "us.anthropic.claude-fable-5-1",
+        "global.anthropic.claude-fable-5-1"
       ],
       "context_length": 1000000,
       "release_date": "2026-09-01",
@@ -3226,8 +3226,8 @@
       "aliases": [
         "anthropic-claude-fable-5.2",
         "system.ai.claude-fable-5-2",
-        "global.anthropic.claude-fable-5-2",
-        "us.anthropic.claude-fable-5-2"
+        "us.anthropic.claude-fable-5-2",
+        "global.anthropic.claude-fable-5-2"
       ],
       "context_length": 1000000,
       "release_date": "2026-11-09",
@@ -3372,13 +3372,13 @@
       "display_name": "Claude Haiku 5.5",
       "aliases": [
         "databricks-claude-haiku-5-5",
+        "anthropic.claude-haiku-5-5",
+        "au.anthropic.claude-haiku-5-5",
         "ca.anthropic.claude-haiku-5-5",
         "jp.anthropic.claude-haiku-5-5",
-        "au.anthropic.claude-haiku-5-5",
-        "global.anthropic.claude-haiku-5-5",
-        "anthropic.claude-haiku-5-5",
         "eu.anthropic.claude-haiku-5-5",
-        "us.anthropic.claude-haiku-5-5"
+        "us.anthropic.claude-haiku-5-5",
+        "global.anthropic.claude-haiku-5-5"
       ],
       "context_length": 1000000,
       "release_date": "2026-10-07",
@@ -3650,12 +3650,12 @@
       "aliases": [
         "anthropic-claude-opus-4.7",
         "databricks-claude-opus-4-7",
-        "claude-opus4-7",
-        "au.anthropic.claude-opus-4-7",
-        "jp.anthropic.claude-opus-4-7",
-        "eu.anthropic.claude-opus-4-7",
+        "global.anthropic.claude-opus-4-7",
         "us.anthropic.claude-opus-4-7",
-        "global.anthropic.claude-opus-4-7"
+        "jp.anthropic.claude-opus-4-7",
+        "au.anthropic.claude-opus-4-7",
+        "eu.anthropic.claude-opus-4-7",
+        "claude-opus4-7"
       ],
       "context_length": 1000000,
       "release_date": "2026-04-14",
@@ -3728,12 +3728,12 @@
       "aliases": [
         "anthropic-claude-opus-4.8",
         "databricks-claude-opus-4-8",
-        "claude-opus4-8",
+        "jp.anthropic.claude-opus-4-8",
+        "au.anthropic.claude-opus-4-8",
+        "us.anthropic.claude-opus-4-8",
         "eu.anthropic.claude-opus-4-8",
         "global.anthropic.claude-opus-4-8",
-        "au.anthropic.claude-opus-4-8",
-        "jp.anthropic.claude-opus-4-8",
-        "us.anthropic.claude-opus-4-8"
+        "claude-opus4-8"
       ],
       "context_length": 1000000,
       "release_date": "2026-05-28",
@@ -3806,11 +3806,11 @@
       "aliases": [
         "anthropic-claude-opus-5",
         "databricks-claude-opus-5",
-        "us.anthropic.claude-opus-5",
-        "eu.anthropic.claude-opus-5",
+        "au.anthropic.claude-opus-5",
         "in.anthropic.claude-opus-5",
         "global.anthropic.claude-opus-5",
-        "au.anthropic.claude-opus-5"
+        "eu.anthropic.claude-opus-5",
+        "us.anthropic.claude-opus-5"
       ],
       "context_length": 1000000,
       "release_date": "2026-07-24",
@@ -3883,11 +3883,11 @@
       "aliases": [
         "anthropic-claude-opus-5.5",
         "databricks-claude-opus-5-5",
-        "jp.anthropic.claude-opus-5-5",
         "au.anthropic.claude-opus-5-5",
+        "eu.anthropic.claude-opus-5-5",
         "us.anthropic.claude-opus-5-5",
         "global.anthropic.claude-opus-5-5",
-        "eu.anthropic.claude-opus-5-5"
+        "jp.anthropic.claude-opus-5-5"
       ],
       "context_length": 1000000,
       "release_date": "2026-09-22",
@@ -4035,9 +4035,9 @@
         "databricks-claude-sonnet-4-6",
         "jp.anthropic.claude-sonnet-4-6",
         "global.anthropic.claude-sonnet-4-6",
+        "au.anthropic.claude-sonnet-4-6",
         "eu.anthropic.claude-sonnet-4-6",
         "anthropic.claude-sonnet-4-6",
-        "au.anthropic.claude-sonnet-4-6",
         "us.anthropic.claude-sonnet-4-6"
       ],
       "context_length": 1000000,
@@ -4110,12 +4110,12 @@
       "display_name": "Claude Sonnet 5",
       "aliases": [
         "databricks-claude-sonnet-5",
-        "in.anthropic.claude-sonnet-5",
         "eu.anthropic.claude-sonnet-5",
-        "global.anthropic.claude-sonnet-5",
-        "au.anthropic.claude-sonnet-5",
         "anthropic.claude-sonnet-5",
-        "us.anthropic.claude-sonnet-5"
+        "au.anthropic.claude-sonnet-5",
+        "global.anthropic.claude-sonnet-5",
+        "us.anthropic.claude-sonnet-5",
+        "in.anthropic.claude-sonnet-5"
       ],
       "context_length": 1000000,
       "release_date": "2026-06-29",
@@ -4188,11 +4188,11 @@
       "aliases": [
         "anthropic-claude-sonnet-5.5",
         "databricks-claude-sonnet-5-5",
-        "eu.anthropic.claude-sonnet-5-5",
+        "au.anthropic.claude-sonnet-5-5",
+        "ca.anthropic.claude-sonnet-5-5",
         "us.anthropic.claude-sonnet-5-5",
         "global.anthropic.claude-sonnet-5-5",
-        "ca.anthropic.claude-sonnet-5-5",
-        "au.anthropic.claude-sonnet-5-5"
+        "eu.anthropic.claude-sonnet-5-5"
       ],
       "context_length": 1000000,
       "release_date": "2026-09-28",
@@ -10446,8 +10446,8 @@
       "media_type": "text",
       "display_name": "MiniMax-M2.5",
       "aliases": [
-        "minimax-m25",
-        "minimax.minimax-m2.5"
+        "minimax.minimax-m2.5",
+        "minimax-m25"
       ],
       "context_length": 204800,
       "release_date": "2026-02-12",
@@ -11138,10 +11138,10 @@
       "aliases": [
         "morph-kimik3",
         "databricks-kimi-k3",
-        "fw-kimi-k3",
-        "in.moonshotai.kimi-k3",
         "us.moonshotai.kimi-k3",
-        "global.moonshotai.kimi-k3"
+        "in.moonshotai.kimi-k3",
+        "global.moonshotai.kimi-k3",
+        "fw-kimi-k3"
       ],
       "context_length": 1048576,
       "release_date": "2026-07-16",
@@ -11202,10 +11202,10 @@
       "media_type": "text",
       "display_name": "Kimi K3.1 Pro",
       "aliases": [
+        "oathbreaker-kimi-k3.1-pro",
         "databricks-kimi-k3-1-pro",
         "fw-kimi-k3.1-pro",
-        "umans-kimi-k3.1-pro",
-        "oathbreaker-kimi-k3.1-pro"
+        "umans-kimi-k3.1-pro"
       ],
       "context_length": 1048576,
       "release_date": "2026-10-23",
@@ -12616,10 +12616,10 @@
       "media_type": "text",
       "display_name": "GPT-5.5",
       "aliases": [
-        "xpersona-gpt-5.5",
         "openai-gpt-5.5",
         "databricks-gpt-5-5",
         "openai-gpt-55",
+        "xpersona-gpt-5.5",
         "duo-chat-gpt-5-5"
       ],
       "release_date": "2026-04-23",
@@ -13001,10 +13001,10 @@
       "aliases": [
         "openai-gpt-5.6-luna",
         "databricks-gpt-5-6-luna",
-        "global.openai.gpt-5.6-luna",
-        "in.openai.gpt-5.6-luna",
-        "us.openai.gpt-5.6-luna",
         "openai-gpt-56-luna",
+        "global.openai.gpt-5.6-luna",
+        "us.openai.gpt-5.6-luna",
+        "in.openai.gpt-5.6-luna",
         "duo-chat-gpt-5-6-luna"
       ],
       "context_length": 1050000,
@@ -13108,9 +13108,9 @@
       "aliases": [
         "openai-gpt-5.6-sol",
         "databricks-gpt-5-6-sol",
+        "openai-gpt-56-sol",
         "us.openai.gpt-5.6-sol",
         "global.openai.gpt-5.6-sol",
-        "openai-gpt-56-sol",
         "duo-chat-gpt-5-6-sol"
       ],
       "context_length": 1050000,
@@ -13214,10 +13214,10 @@
       "aliases": [
         "openai-gpt-5.6-terra",
         "databricks-gpt-5-6-terra",
-        "global.openai.gpt-5.6-terra",
-        "in.openai.gpt-5.6-terra",
-        "us.openai.gpt-5.6-terra",
         "openai-gpt-56-terra",
+        "global.openai.gpt-5.6-terra",
+        "us.openai.gpt-5.6-terra",
+        "in.openai.gpt-5.6-terra",
         "duo-chat-gpt-5-6-terra"
       ],
       "context_length": 1050000,
@@ -13504,8 +13504,8 @@
       "aliases": [
         "openai-gpt-6-luna",
         "databricks-gpt-6-luna",
-        "us.openai.gpt-6-luna",
         "global.openai.gpt-6-luna",
+        "us.openai.gpt-6-luna",
         "duo-chat-gpt-6-luna"
       ],
       "context_length": 1050000,
@@ -13609,8 +13609,8 @@
       "aliases": [
         "openai-gpt-6-sol",
         "databricks-gpt-6-sol",
-        "global.openai.gpt-6-sol",
         "us.openai.gpt-6-sol",
+        "global.openai.gpt-6-sol",
         "duo-chat-gpt-6-sol"
       ],
       "context_length": 1050000,
@@ -13714,9 +13714,9 @@
       "aliases": [
         "openai-gpt-6-1-sol",
         "databricks-gpt-6-1-sol",
+        "openai-gpt-61-sol",
         "us.openai.gpt-6.1-sol",
         "global.openai.gpt-6.1-sol",
-        "openai-gpt-61-sol",
         "duo-chat-gpt-6-1-sol"
       ],
       "context_length": 1050000,
@@ -13898,9 +13898,9 @@
       "aliases": [
         "openai-gpt-6.1-terra",
         "databricks-gpt-6-1-terra",
-        "global.openai.gpt-6.1-terra",
+        "openai-gpt-61-terra",
         "us.openai.gpt-6.1-terra",
-        "openai-gpt-61-terra"
+        "global.openai.gpt-6.1-terra"
       ],
       "context_length": 1050000,
       "release_date": "2026-10-26",
@@ -14003,9 +14003,9 @@
       "aliases": [
         "openai-gpt-6.2-astra",
         "system.ai.gpt-6-2-astra",
-        "us.openai.gpt-6.2-astra",
+        "openai-gpt-62-astra",
         "global.openai.gpt-6.2-astra",
-        "openai-gpt-62-astra"
+        "us.openai.gpt-6.2-astra"
       ],
       "context_length": 1050000,
       "release_date": "2026-11-17",
@@ -14206,9 +14206,9 @@
       "aliases": [
         "openai-gpt-6.2-sol",
         "system.ai.gpt-6-2-sol",
-        "us.openai.gpt-6.2-sol",
+        "openai-gpt-62-sol",
         "global.openai.gpt-6.2-sol",
-        "openai-gpt-62-sol"
+        "us.openai.gpt-6.2-sol"
       ],
       "context_length": 1050000,
       "release_date": "2026-11-17",
@@ -17934,8 +17934,8 @@
       "media_type": "text",
       "display_name": "Grok 4.6",
       "aliases": [
-        "xai.grok-4.6",
         "databricks-grok-4-6",
+        "xai.grok-4.6",
         "us.xai.grok-4.6",
         "global.xai.grok-4.6"
       ],
@@ -18018,8 +18018,8 @@
       "media_type": "text",
       "display_name": "Grok 4.7",
       "aliases": [
-        "xai.grok-4.7",
         "databricks-grok-4-7",
+        "xai.grok-4.7",
         "global.xai.grok-4.7",
         "us.xai.grok-4.7"
       ],
@@ -18809,8 +18809,8 @@
       "media_type": "text",
       "display_name": "GLM-4.7",
       "aliases": [
-        "zai.glm-4.7",
-        "zai-org-glm-4.7"
+        "zai-org-glm-4.7",
+        "zai.glm-4.7"
       ],
       "context_length": 202752,
       "release_date": "2025-12-22",
@@ -19232,9 +19232,9 @@
       "media_type": "text",
       "display_name": "GLM-5.2",
       "aliases": [
-        "glm5.2",
         "databricks-glm-5-2",
-        "zai-org-glm-5-2"
+        "zai-org-glm-5-2",
+        "glm5.2"
       ],
       "context_length": 1000000,
       "release_date": "2026-06-13",
@@ -19297,14 +19297,14 @@
       "aliases": [
         "zai-glm-5-3",
         "glm5.3",
+        "oathbreaker-glm-5.3",
         "databricks-glm-5-3",
+        "z-ai-glm-5-3",
+        "us.zai.glm-5.3",
+        "global.zai.glm-5.3",
         "fw-glm-5.3",
         "umans-glm-5.3",
-        "global.zai.glm-5.3",
-        "us.zai.glm-5.3",
-        "open-glm-5-3",
-        "oathbreaker-glm-5.3",
-        "z-ai-glm-5-3"
+        "open-glm-5-3"
       ],
       "context_length": 1000000,
       "release_date": "2026-08-14",
@@ -19368,11 +19368,11 @@
         "zai-glm-5-3-flash",
         "morph-glm53flash",
         "glm5.3-flash",
-        "z-ai-glm-5-3-flash",
+        "oathbreaker-glm-5.3-flash",
         "databricks-glm-5-3-flash",
+        "z-ai-glm-5-3-flash",
         "fw-glm-5.3-flash",
-        "umans-glm-5.3-flash",
-        "oathbreaker-glm-5.3-flash"
+        "umans-glm-5.3-flash"
       ],
       "context_length": 1000000,
       "release_date": "2026-08-26",
@@ -20107,8 +20107,8 @@
           "endpoint": "ark-chat"
         },
         {
-          "api_model_name": "deepseek-v4.1-flash",
-          "entry": "deepseek/deepseek-flash",
+          "api_model_name": "glm-5.3",
+          "entry": "zhipu/glm-5.3",
           "endpoint": "ark-chat"
         },
         {
@@ -20122,18 +20122,18 @@
           "endpoint": "ark-chat"
         },
         {
-          "api_model_name": "kimi-k3.1-pro",
-          "entry": "moonshot/kimi-k3.1-pro",
-          "endpoint": "ark-chat"
-        },
-        {
           "api_model_name": "deepseek-v4-pro",
           "entry": "deepseek/deepseek-v4-pro",
           "endpoint": "ark-chat"
         },
         {
-          "api_model_name": "glm-5.3",
-          "entry": "zhipu/glm-5.3",
+          "api_model_name": "deepseek-v4.1-flash",
+          "entry": "deepseek/deepseek-flash",
+          "endpoint": "ark-chat"
+        },
+        {
+          "api_model_name": "kimi-k3.1-pro",
+          "entry": "moonshot/kimi-k3.1-pro",
           "endpoint": "ark-chat"
         }
       ],
@@ -20683,8 +20683,8 @@
           "min_app_version": "0.38.1"
         },
         {
-          "api_model_name": "deepseek-v4.1-flash",
-          "entry": "deepseek/deepseek-flash",
+          "api_model_name": "kimi-k3",
+          "entry": "moonshot/kimi-k3",
           "endpoint": "dashscope-chat",
           "min_app_version": "0.38.1"
         },
@@ -20695,20 +20695,8 @@
           "min_app_version": "0.38.1"
         },
         {
-          "api_model_name": "glm-5",
-          "entry": "zhipu/glm-5",
-          "endpoint": "dashscope-chat",
-          "min_app_version": "0.38.1"
-        },
-        {
-          "api_model_name": "kimi-k2.6",
-          "entry": "moonshot/kimi-k2.6",
-          "endpoint": "dashscope-chat",
-          "min_app_version": "0.38.1"
-        },
-        {
-          "api_model_name": "kimi-k3",
-          "entry": "moonshot/kimi-k3",
+          "api_model_name": "glm-5.3",
+          "entry": "zhipu/glm-5.3",
           "endpoint": "dashscope-chat",
           "min_app_version": "0.38.1"
         },
@@ -20719,8 +20707,8 @@
           "min_app_version": "0.38.1"
         },
         {
-          "api_model_name": "kimi-k3.1-pro",
-          "entry": "moonshot/kimi-k3.1-pro",
+          "api_model_name": "kimi-k2.6",
+          "entry": "moonshot/kimi-k2.6",
           "endpoint": "dashscope-chat",
           "min_app_version": "0.38.1"
         },
@@ -20731,8 +20719,20 @@
           "min_app_version": "0.38.1"
         },
         {
-          "api_model_name": "glm-5.3",
-          "entry": "zhipu/glm-5.3",
+          "api_model_name": "deepseek-v4.1-flash",
+          "entry": "deepseek/deepseek-flash",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "kimi-k3.1-pro",
+          "entry": "moonshot/kimi-k3.1-pro",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "glm-5",
+          "entry": "zhipu/glm-5",
           "endpoint": "dashscope-chat",
           "min_app_version": "0.38.1"
         }
