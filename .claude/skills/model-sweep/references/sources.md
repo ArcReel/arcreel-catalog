@@ -54,6 +54,7 @@
 - 模型列表：https://help.aliyun.com/zh/model-studio/getting-started/models
 - 新发布模型：https://help.aliyun.com/zh/model-studio/newly-released-models
 - 第三方媒体接口：[PixVerse 文生视频](https://help.aliyun.com/zh/model-studio/pixverse-text-to-video-api-reference)、[PixVerse 图生视频](https://help.aliyun.com/zh/model-studio/pixverse-image-to-video-api-reference)、[Vidu 图像生成](https://help.aliyun.com/zh/model-studio/vidu-image-generation-api-reference)
+- 新媒体调用契约：[HappyWan 视频](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)、[Kling 图像生成](https://help.aliyun.com/zh/model-studio/kling-image-generation-api-reference)、[Kling 长图生成](https://help.aliyun.com/zh/model-studio/kling-long-image-generation-api-reference)
 - 定价：https://help.aliyun.com/zh/model-studio/model-pricing（WebFetch 会截断正文，用 `curl` 读原文）
 - 上下文缓存计价：https://help.aliyun.com/zh/model-studio/context-cache（注意型号级例外，仅控制台公开的价格不写入）
 
