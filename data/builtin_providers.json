@@ -337,7 +337,8 @@
     ],
     "exclude": [
       "^doubao-seedream-",
-      "^doubao-seed-2\\.0-code$"
+      "^doubao-seed-2\\.0-code$",
+      "^kimi-k3$"
     ],
     "models": [
       {
@@ -1291,6 +1292,15 @@
       {
         "api_model_name": "mimo-v2.6-flash",
         "entry": "xiaomi/mimo-v2.6-flash",
+        "agent_protocols": [
+          "anthropic",
+          "openai_chat"
+        ],
+        "default_agent_protocol": "anthropic"
+      },
+      {
+        "api_model_name": "mimo-v2.6-pro-ultraspeed",
+        "entry": "xiaomi/mimo-v2.6-pro-ultraspeed",
         "agent_protocols": [
           "anthropic",
           "openai_chat"

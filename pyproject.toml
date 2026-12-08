@@ -2,7 +2,7 @@
 name = "arcreel-catalog-build"
 version = "0.0.0"
 description = "Build pipeline for the ArcReel model catalog data"
-requires-python = ">=3.12"
+requires-python = ">=3.14"
 # 校验器只有一份：始终取 ArcReel main 上的 arcreel-catalog-core（不提交 uv.lock，CI 每次重新解析）
 dependencies = [
     "arcreel-catalog-core @ git+https://github.com/ArcReel/ArcReel@main#subdirectory=packages/arcreel-catalog-core",

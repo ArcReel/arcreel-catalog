@@ -61,7 +61,6 @@
     "context_length": 262144,
     "facts": {
       "image_input": true,
-      "structured_output": true,
       "reasoning_efforts": [
         "low",
         "high",
