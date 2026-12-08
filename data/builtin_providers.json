@@ -492,7 +492,11 @@
       },
       {
         "api_model_name": "o3-pro",
-        "entry": "openai/o3-pro"
+        "entry": "openai/o3-pro",
+        "agent_protocols": [
+          "openai_responses"
+        ],
+        "default_agent_protocol": "openai_responses"
       },
       {
         "api_model_name": "gpt-image-2.6-sunburst",
@@ -1186,6 +1190,17 @@
         "entry": "moonshot/kimi-k2.8-preview",
         "agent_protocols": [
           "anthropic",
+          "openai_responses",
+          "openai_chat"
+        ],
+        "default_agent_protocol": "anthropic"
+      },
+      {
+        "api_model_name": "kimi-for-coding-highspeed",
+        "entry": "moonshot/kimi-k2.7-code-highspeed",
+        "agent_protocols": [
+          "anthropic",
+          "openai_responses",
           "openai_chat"
         ],
         "default_agent_protocol": "anthropic"
@@ -1195,6 +1210,7 @@
         "entry": "moonshot/kimi-k3.1-pro",
         "agent_protocols": [
           "anthropic",
+          "openai_responses",
           "openai_chat"
         ],
         "default_agent_protocol": "anthropic"
@@ -1204,6 +1220,7 @@
         "entry": "moonshot/kimi-k3.1-pro-highspeed",
         "agent_protocols": [
           "anthropic",
+          "openai_responses",
           "openai_chat"
         ],
         "default_agent_protocol": "anthropic"
@@ -1213,6 +1230,17 @@
         "entry": "moonshot/kimi-k3",
         "agent_protocols": [
           "anthropic",
+          "openai_responses",
+          "openai_chat"
+        ],
+        "default_agent_protocol": "anthropic"
+      },
+      {
+        "api_model_name": "k3-256k",
+        "entry": "moonshot/kimi-k3-256k",
+        "agent_protocols": [
+          "anthropic",
+          "openai_responses",
           "openai_chat"
         ],
         "default_agent_protocol": "anthropic"

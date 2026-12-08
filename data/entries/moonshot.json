@@ -52,5 +52,21 @@
     "facts": {
       "max_output_tokens": 1048576
     }
+  },
+  {
+    "maker": "moonshot",
+    "name": "kimi-k3-256k",
+    "media_type": "text",
+    "display_name": "Kimi K3 256K",
+    "context_length": 262144,
+    "facts": {
+      "image_input": true,
+      "structured_output": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ]
+    }
   }
 ]
