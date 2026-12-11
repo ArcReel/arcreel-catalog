@@ -62,6 +62,11 @@
       {
         "api_model_name": "gemini-3.8-flash-lite-tts",
         "entry": "google/gemini-3.8-flash-lite-tts"
+      },
+      {
+        "api_model_name": "gemini-nano-banana-3",
+        "entry": "google/gemini-nano-banana-3",
+        "min_app_version": "0.36.0"
       }
     ],
     "defaults": {
@@ -146,6 +151,11 @@
       {
         "api_model_name": "gemini-2.5-flash-lite-preview-tts",
         "entry": "google/gemini-2.5-flash-lite-preview-tts"
+      },
+      {
+        "api_model_name": "gemini-nano-banana-3",
+        "entry": "google/gemini-nano-banana-3",
+        "min_app_version": "0.36.0"
       }
     ],
     "defaults": {
@@ -297,7 +307,12 @@
       {
         "api_model_name": "doubao-seedance-2.5",
         "entry": "bytedance/doubao-seedance-2.5",
-        "endpoint": "ark-seedance-2-5"
+        "endpoint": "ark-seedance-2-5",
+        "resolutions": [
+          "480p",
+          "720p",
+          "1080p"
+        ]
       },
       {
         "api_model_name": "seed-tts-2.0",
@@ -323,6 +338,15 @@
       {
         "api_model_name": "deepseek-v4.1-flash-economy",
         "entry": "deepseek/deepseek-v4.1-flash-economy"
+      },
+      {
+        "api_model_name": "minimax-m4",
+        "entry": "minimax/MiniMax-M4",
+        "agent_protocols": [
+          "anthropic",
+          "openai_chat"
+        ],
+        "default_agent_protocol": "anthropic"
       }
     ],
     "defaults": {
@@ -542,6 +566,11 @@
       {
         "api_model_name": "gpt-image-2",
         "entry": "openai/gpt-image-2"
+      },
+      {
+        "api_model_name": "gpt-6.2-sol",
+        "entry": "openai/gpt-6.2-sol",
+        "endpoint": "openai-responses"
       }
     ],
     "defaults": {
@@ -789,6 +818,24 @@
         "api_model_name": "pixverse/pixverse-v6-max-it2v",
         "entry": "pixverse/pixverse-v6-max-it2v",
         "endpoint": "dashscope-pixverse-video"
+      },
+      {
+        "api_model_name": "happywan",
+        "entry": "alibaba/happywan",
+        "endpoint": "dashscope-happywan-video",
+        "min_app_version": "0.40.1"
+      },
+      {
+        "api_model_name": "happywan-prime",
+        "entry": "alibaba/happywan-prime",
+        "endpoint": "dashscope-happywan-video",
+        "min_app_version": "0.40.1"
+      },
+      {
+        "api_model_name": "kling/kling-v4-image-generation",
+        "entry": "kuaishou/kling-v4-image-generation",
+        "endpoint": "dashscope-kling-image",
+        "min_app_version": "0.40.1"
       }
     ],
     "defaults": {

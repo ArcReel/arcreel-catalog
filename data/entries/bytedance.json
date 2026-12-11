@@ -1522,7 +1522,8 @@
       "resolutions": [
         "480p",
         "720p",
-        "1080p"
+        "1080p",
+        "4k"
       ],
       "max_reference_images": 30,
       "text_to_video": true,
@@ -1583,6 +1584,20 @@
                 "input_video": true
               },
               "price": 46.0
+            },
+            {
+              "when": {
+                "resolution": "4k",
+                "input_video": false
+              },
+              "price": 31.0
+            },
+            {
+              "when": {
+                "resolution": "4k",
+                "input_video": true
+              },
+              "price": 19.0
             }
           ],
           "defaults": {

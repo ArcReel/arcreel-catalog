@@ -139,25 +139,25 @@
               "when": {
                 "resolution": "720p"
               },
-              "price": 0.59375
+              "price": 0.5
             },
             {
               "when": {
                 "resolution": "1080p"
               },
-              "price": 0.75
+              "price": 0.5
             },
             {
               "when": {
                 "resolution": "2K"
               },
-              "price": 1.1875
+              "price": 1
             },
             {
               "when": {
                 "resolution": "4K"
               },
-              "price": 2.4375
+              "price": 2
             }
           ],
           "defaults": {

@@ -11,10 +11,10 @@
 
 ## gemini-vertex
 
-- 模型版本与退役日期：https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions
-- 发布说明：https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
+- 模型版本与退役日期：https://docs.cloud.google.com/gemini/platform/models/model-versions
+- 发布说明：https://docs.cloud.google.com/gemini/platform/release-notes
 - 定价：https://cloud.google.com/model-garden/pricing
-- Veo 3.1 Fast 4K 规格交叉核对：型号卡片（https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate）仅列 720p/1080p，而官方示例（https://googlecloudplatform.github.io/genmedia-creative-studio/core/foundation-models/veo/）、型号级吞吐量规格（https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/provisioned-throughput/supported-models）与官方定价页均包含 4K（8 秒，$0.30/s 含音频、$0.25/s 无音频）；目录以三份官方资料为准，保留此差异说明
+- Veo 3.1 Fast 4K 规格交叉核对：型号卡片（https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate）仅列 720p/1080p，而官方示例（https://googlecloudplatform.github.io/genmedia-creative-studio/core/foundation-models/veo/）、型号级吞吐量规格（https://docs.cloud.google.com/gemini/platform/models/consumption-options/provisioned-throughput/supported-models）与官方定价页均包含 4K（8 秒，$0.30/s 含音频、$0.25/s 无音频）；目录以三份官方资料为准，保留此差异说明
 
 ## ark
 
@@ -32,13 +32,19 @@
 - 模型下线公告：https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-model-deprecation-announcement.md
 - 全文文本（含下线公告与价格表）：https://ark.volcengine.com/llms-full/agent-coding-plan-subscriptions.txt
 
+## ark-coding-plan
+
+- 支持的模型：https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-plan-overview.md
+- 模型发布记录：https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-model-release.md
+- 模型下线公告：https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-model-deprecation.md
+
 ## grok
 
-- 模型与价格：https://docs.x.ai/developers/models
-- 分档价和输入图价只在各型号页的价格展开区里，要进型号页读（[Grok Imagine Image](https://docs.x.ai/developers/models/grok-imagine-image)、[Grok Imagine Image 2.0](https://docs.x.ai/developers/models/grok-imagine-image-2.0)）
-- 官方聚合定价：https://docs.x.ai/developers/pricing
-- 发布说明：https://docs.x.ai/developers/release-notes
-- 退役迁移说明在 `https://docs.x.ai/developers/migration/<批次>` 下，每批一页（例如 <https://docs.x.ai/developers/migration/may-15-retirement>、<https://docs.x.ai/developers/migration/imagine-image-quality-nov-2>），索引页本身是 404，从发布说明里的链接进入
+- 模型与价格：https://docs.grok.com/developers/models
+- 分档价和输入图价只在各型号页的价格展开区里，要进型号页读（[Grok Imagine Image](https://docs.grok.com/developers/models/grok-imagine-image)、[Grok Imagine Image 2.0](https://docs.grok.com/developers/models/grok-imagine-image-2.0)）
+- 官方聚合定价：https://docs.grok.com/developers/pricing
+- 发布说明：https://docs.grok.com/developers/release-notes
+- 退役迁移说明在 `https://docs.grok.com/developers/migration/<批次>` 下，每批一页（例如 <https://docs.grok.com/developers/migration/may-15-retirement>、<https://docs.grok.com/developers/migration/imagine-image-quality-nov-2>），索引页本身是 404，从发布说明里的链接进入
 - 新闻页 https://x.ai/news 抓不到时，以模型页与发布说明为准
 
 ## openai
@@ -53,7 +59,7 @@
 - 模型下线：<https://help.aliyun.com/zh/model-studio/model-depreciation>（逐批公告在 <https://www.aliyun.com/notice/> 下）
 - 模型列表：https://help.aliyun.com/zh/model-studio/getting-started/models
 - 新发布模型：https://help.aliyun.com/zh/model-studio/newly-released-models
-- 第三方媒体接口：[PixVerse 文生视频](https://help.aliyun.com/zh/model-studio/pixverse-text-to-video-api-reference)、[PixVerse 图生视频](https://help.aliyun.com/zh/model-studio/pixverse-image-to-video-api-reference)、[Vidu 图像生成](https://help.aliyun.com/zh/model-studio/vidu-image-generation-api-reference)
+- 第三方媒体接口：[PixVerse 文生视频](https://help.aliyun.com/zh/model-studio/pixverse-text-to-video-api-reference)、[PixVerse 图生视频](https://help.aliyun.com/zh/model-studio/pixverse-image-to-video-api-reference)、[Vidu 图像生成](https://help.aliyun.com/zh/model-studio/vidu-image-generation-api-reference)、[Vidu 图生视频](https://help.aliyun.com/zh/model-studio/vidu-image-to-video-api-reference)、[Vidu 参考生视频](https://help.aliyun.com/zh/model-studio/vidu-reference-to-video-api-reference)
 - 新媒体调用契约：[HappyWan 视频](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)、[Kling 图像生成](https://help.aliyun.com/zh/model-studio/kling-image-generation-api-reference)、[Kling 长图生成](https://help.aliyun.com/zh/model-studio/kling-long-image-generation-api-reference)
 - 定价：https://help.aliyun.com/zh/model-studio/model-pricing（WebFetch 会截断正文，用 `curl` 读原文）
 - 上下文缓存计价：https://help.aliyun.com/zh/model-studio/context-cache（注意型号级例外，仅控制台公开的价格不写入）
@@ -64,6 +70,12 @@
 - 模型发布记录：https://platform.minimax.cn/docs/release-notes/models.md
 - 接口总览（国际站）：https://platform.minimax.io/docs/api-reference/api-overview
 - 定价：https://platform.minimax.cn/docs/pricing/overview.md
+
+## minimax-coding-plan
+
+- 套餐模型：https://platform.minimax.cn/docs/m-plan/intro.md
+- FAQ：https://platform.minimax.cn/docs/m-plan/faq.md
+- 旧 Token Plan：https://platform.minimax.cn/docs/m-plan/token-plan-notice.md
 
 ## kling
 
@@ -83,11 +95,14 @@
 - 文档索引：<https://wiki.agnes-ai.com/llms.txt>
 - 定价：https://wiki.agnes-ai.com/en/docs/pricing.md
 
-## 其他模型厂商（文本，自动构建）
+## 其他内置文本厂商与套餐
 
-只核实生命周期信号涉及的型号。
+核实生命周期信号涉及的型号，并核对各渠道清单。
 
 - Anthropic：https://platform.claude.com/docs/en/about-claude/model-deprecations
-- DeepSeek：<https://api-docs.deepseek.com/updates>、<https://api-docs.deepseek.com/quick_start/pricing.md>（不带 `.md` 的地址返回「Your First API Call」页）
-- Moonshot（Kimi）：https://platform.kimi.com/docs/models.md
+- DeepSeek：<https://api-docs.deepseek.com/updates>、<https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md>（中国区价格）
+- Moonshot（Kimi）：https://platform.kimi.com/docs/models.md 、https://platform.kimi.com/docs/pricing/chat.md
+- Kimi Code：https://www.kimi.com/code/docs/kimi-code/models.html 、https://www.kimi.com/code/docs/kimi-code/whats-new.html
 - 智谱：<https://docs.bigmodel.cn/cn/guide/start/model-overview>（没有独立的下线公告页，弃用信息写在各模型页）
+- 智谱 Coding Plan：https://docs.bigmodel.cn/cn/coding-plan/overview.md
+- 小米 MiMo 与 Token Plan：https://platform.xiaomimimo.com/dashboard 、https://platform.xiaomimimo.com/token-plan/
