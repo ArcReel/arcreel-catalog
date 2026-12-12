@@ -2359,5 +2359,73 @@
         }
       ]
     }
+  },
+  {
+    "maker": "alibaba",
+    "name": "qwen4-35b-a3b",
+    "media_type": "text",
+    "display_name": "Qwen4 35B-A3B",
+    "context_length": 1000000,
+    "release_date": "2026-12-04",
+    "facts": {
+      "image_input": true,
+      "structured_output": true,
+      "max_output_tokens": 262144
+    },
+    "price": {
+      "currency": "CNY",
+      "meters": [
+        {
+          "meter": "uncached_input_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 0.4
+            }
+          ]
+        },
+        {
+          "meter": "cache_read_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 0.02
+            }
+          ]
+        },
+        {
+          "meter": "cache_write_5m_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 0.5
+            }
+          ]
+        },
+        {
+          "meter": "cache_write_1h_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 0.8
+            }
+          ]
+        },
+        {
+          "meter": "output_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 2.4
+            }
+          ]
+        }
+      ]
+    }
   }
 ]
