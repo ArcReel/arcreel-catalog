@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-12T01:31:49Z",
+  "dataset_version": "2026-12-12T01:37:03Z",
   "entries": [
     {
       "maker": "agnes",
@@ -2785,6 +2785,61 @@
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 262144
+      },
+      "price": {
+        "currency": "CNY",
+        "meters": [
+          {
+            "meter": "uncached_input_tokens",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 0.4
+              }
+            ]
+          },
+          {
+            "meter": "cache_read_tokens",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 0.02
+              }
+            ]
+          },
+          {
+            "meter": "cache_write_5m_tokens",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 0.5
+              }
+            ]
+          },
+          {
+            "meter": "cache_write_1h_tokens",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 0.8
+              }
+            ]
+          },
+          {
+            "meter": "output_tokens",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 2.4
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -14788,6 +14843,71 @@
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 128000
+      },
+      "price": {
+        "currency": "USD",
+        "meters": [
+          {
+            "meter": "uncached_input_tokens",
+            "dims": [
+              "context_tier"
+            ],
+            "rows": [
+              {
+                "when": {
+                  "context_tier": 0
+                },
+                "price": 8.0
+              },
+              {
+                "when": {
+                  "context_tier": 272000
+                },
+                "price": 16.0
+              }
+            ]
+          },
+          {
+            "meter": "cache_read_tokens",
+            "dims": [
+              "context_tier"
+            ],
+            "rows": [
+              {
+                "when": {
+                  "context_tier": 0
+                },
+                "price": 0.4
+              },
+              {
+                "when": {
+                  "context_tier": 272000
+                },
+                "price": 0.8
+              }
+            ]
+          },
+          {
+            "meter": "output_tokens",
+            "dims": [
+              "context_tier"
+            ],
+            "rows": [
+              {
+                "when": {
+                  "context_tier": 0
+                },
+                "price": 40.0
+              },
+              {
+                "when": {
+                  "context_tier": 272000
+                },
+                "price": 60.0
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -21083,6 +21203,11 @@
           "endpoint": "openai-responses"
         },
         {
+          "api_model_name": "gpt-6.3-astra",
+          "entry": "openai/gpt-6.3-astra",
+          "endpoint": "openai-responses"
+        },
+        {
           "api_model_name": "gpt-5.4",
           "entry": "openai/gpt-5.4",
           "endpoint": "openai-responses"
@@ -21165,11 +21290,6 @@
         {
           "api_model_name": "gpt-6.2-sol-healthcare",
           "entry": "openai/gpt-6.2-sol-healthcare",
-          "endpoint": "openai-responses"
-        },
-        {
-          "api_model_name": "gpt-6.3-astra",
-          "entry": "openai/gpt-6.3-astra",
           "endpoint": "openai-responses"
         }
       ],
