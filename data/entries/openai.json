@@ -3077,5 +3077,83 @@
         }
       ]
     }
+  },
+  {
+    "maker": "openai",
+    "name": "gpt-6.3-astra",
+    "media_type": "text",
+    "display_name": "GPT-6.3 Astra",
+    "context_length": 1050000,
+    "release_date": "2026-12-11",
+    "facts": {
+      "image_input": true,
+      "structured_output": true,
+      "max_output_tokens": 128000
+    },
+    "price": {
+      "currency": "USD",
+      "meters": [
+        {
+          "meter": "uncached_input_tokens",
+          "dims": [
+            "context_tier"
+          ],
+          "rows": [
+            {
+              "when": {
+                "context_tier": 0
+              },
+              "price": 8.0
+            },
+            {
+              "when": {
+                "context_tier": 272000
+              },
+              "price": 16.0
+            }
+          ]
+        },
+        {
+          "meter": "cache_read_tokens",
+          "dims": [
+            "context_tier"
+          ],
+          "rows": [
+            {
+              "when": {
+                "context_tier": 0
+              },
+              "price": 0.4
+            },
+            {
+              "when": {
+                "context_tier": 272000
+              },
+              "price": 0.8
+            }
+          ]
+        },
+        {
+          "meter": "output_tokens",
+          "dims": [
+            "context_tier"
+          ],
+          "rows": [
+            {
+              "when": {
+                "context_tier": 0
+              },
+              "price": 40.0
+            },
+            {
+              "when": {
+                "context_tier": 272000
+              },
+              "price": 60.0
+            }
+          ]
+        }
+      ]
+    }
   }
 ]

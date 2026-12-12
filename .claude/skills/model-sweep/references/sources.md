@@ -12,7 +12,7 @@
 ## gemini-vertex
 
 - 模型版本与退役日期：https://docs.cloud.google.com/gemini/platform/models/model-versions
-- 发布说明：https://docs.cloud.google.com/gemini/platform/release-notes
+- 发布说明：https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
 - 定价：https://cloud.google.com/model-garden/pricing
 - Veo 3.1 Fast 4K 规格交叉核对：型号卡片（https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate）仅列 720p/1080p，而官方示例（https://googlecloudplatform.github.io/genmedia-creative-studio/core/foundation-models/veo/）、型号级吞吐量规格（https://docs.cloud.google.com/gemini/platform/models/consumption-options/provisioned-throughput/supported-models）与官方定价页均包含 4K（8 秒，$0.30/s 含音频、$0.25/s 无音频）；目录以三份官方资料为准，保留此差异说明
 
@@ -57,12 +57,12 @@
 ## dashscope
 
 - 模型下线：<https://help.aliyun.com/zh/model-studio/model-depreciation>（逐批公告在 <https://www.aliyun.com/notice/> 下）
-- 模型列表：https://help.aliyun.com/zh/model-studio/getting-started/models
+- 模型列表：https://help.aliyun.com/zh/model-studio/models
 - 新发布模型：https://help.aliyun.com/zh/model-studio/newly-released-models
 - 第三方媒体接口：[PixVerse 文生视频](https://help.aliyun.com/zh/model-studio/pixverse-text-to-video-api-reference)、[PixVerse 图生视频](https://help.aliyun.com/zh/model-studio/pixverse-image-to-video-api-reference)、[Vidu 图像生成](https://help.aliyun.com/zh/model-studio/vidu-image-generation-api-reference)、[Vidu 图生视频](https://help.aliyun.com/zh/model-studio/vidu-image-to-video-api-reference)、[Vidu 参考生视频](https://help.aliyun.com/zh/model-studio/vidu-reference-to-video-api-reference)
 - 新媒体调用契约：[HappyWan 视频](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)、[Kling 图像生成](https://help.aliyun.com/zh/model-studio/kling-image-generation-api-reference)、[Kling 长图生成](https://help.aliyun.com/zh/model-studio/kling-long-image-generation-api-reference)
 - 定价：https://help.aliyun.com/zh/model-studio/model-pricing（WebFetch 会截断正文，用 `curl` 读原文）
-- 上下文缓存计价：https://help.aliyun.com/zh/model-studio/context-cache（注意型号级例外，仅控制台公开的价格不写入）
+- 上下文缓存计价：https://help.aliyun.com/zh/model-studio/context-cache（注意型号级例外，先查公开型号卡片，如 [Qwen4-35B-A3B](https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b)；仍只见于控制台的价格不写入）
 
 ## minimax
 
@@ -105,4 +105,4 @@
 - Kimi Code：https://www.kimi.com/code/docs/kimi-code/models.html 、https://www.kimi.com/code/docs/kimi-code/whats-new.html
 - 智谱：<https://docs.bigmodel.cn/cn/guide/start/model-overview>（没有独立的下线公告页，弃用信息写在各模型页）
 - 智谱 Coding Plan：https://docs.bigmodel.cn/cn/coding-plan/overview.md
-- 小米 MiMo 与 Token Plan：https://platform.xiaomimimo.com/dashboard 、https://platform.xiaomimimo.com/token-plan/
+- 小米 MiMo 模型发布、按量价格与 Token Plan：https://mimo.mi.com/docs/updates/model 、https://mimo.mi.com/docs/pricing 、https://mimo.mi.com/platform/docs/en-US/price/token-plan

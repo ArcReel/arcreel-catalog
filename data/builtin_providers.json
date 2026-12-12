@@ -571,6 +571,10 @@
         "api_model_name": "gpt-6.2-sol",
         "entry": "openai/gpt-6.2-sol",
         "endpoint": "openai-responses"
+      },
+      {
+        "api_model_name": "gpt-6.3-astra",
+        "entry": "openai/gpt-6.3-astra"
       }
     ],
     "defaults": {
