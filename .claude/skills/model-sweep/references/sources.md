@@ -105,4 +105,4 @@
 - Kimi Code：https://www.kimi.com/code/docs/kimi-code/models.html 、https://www.kimi.com/code/docs/kimi-code/whats-new.html
 - 智谱：<https://docs.bigmodel.cn/cn/guide/start/model-overview>（没有独立的下线公告页，弃用信息写在各模型页）
 - 智谱 Coding Plan：https://docs.bigmodel.cn/cn/coding-plan/overview.md
-- 小米 MiMo 模型发布、按量价格与 Token Plan：https://mimo.mi.com/docs/updates/model 、https://mimo.mi.com/docs/pricing 、https://mimo.mi.com/platform/docs/en-US/price/token-plan
+- 小米 MiMo 模型发布、按量价格与 Token Plan：https://mimo.mi.com/docs/en-US/updates/model.md 、https://mimo.mi.com/docs/en-US/price/pay-as-you-go.md 、https://mimo.mi.com/docs/en-US/price/token-plan.md
