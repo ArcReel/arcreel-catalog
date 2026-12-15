@@ -5,7 +5,8 @@
     ],
     "exclude": [
       "^gemini-3\\.5-flash$",
-      "^gemini-3\\.7-flash$"
+      "^gemini-3\\.7-flash$",
+      "^gemini-4-argon$"
     ],
     "models": [
       {
@@ -860,6 +861,10 @@
       {
         "api_model_name": "MiniMax-M4",
         "entry": "minimax/MiniMax-M4"
+      },
+      {
+        "api_model_name": "MiniMax-M4-Highspeed",
+        "entry": "minimax/MiniMax-M4-Highspeed"
       },
       {
         "api_model_name": "MiniMax-M3",

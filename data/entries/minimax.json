@@ -48,6 +48,51 @@
   },
   {
     "maker": "minimax",
+    "name": "MiniMax-M4-Highspeed",
+    "media_type": "text",
+    "display_name": "MiniMax M4 Highspeed",
+    "context_length": 1000000,
+    "facts": {
+      "image_input": true
+    },
+    "price": {
+      "currency": "CNY",
+      "meters": [
+        {
+          "meter": "uncached_input_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 10.0
+            }
+          ]
+        },
+        {
+          "meter": "cache_read_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 0.6
+            }
+          ]
+        },
+        {
+          "meter": "output_tokens",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 40.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "maker": "minimax",
     "name": "MiniMax-M2.7",
     "media_type": "text",
     "display_name": "MiniMax M2.7",
