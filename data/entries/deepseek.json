@@ -51,7 +51,9 @@
     "media_type": "text",
     "display_name": "DeepSeek V4.1 Flash",
     "aliases": [
-      "deepseek-v4.1-flash"
+      "deepseek-v4.1-flash",
+      "deepseek-v4.1-flash-1214",
+      "deepseek-v4-1-flash-261214"
     ],
     "context_length": 1048576,
     "release_date": "2026-09-10",
@@ -169,7 +171,8 @@
       "max_output_tokens": 393216
     },
     "aliases": [
-      "deepseek-v4-1-flash-economy-261017"
+      "deepseek-v4-1-flash-economy-261017",
+      "deepseek-v4-1-flash-economy-261214"
     ]
   }
 ]
