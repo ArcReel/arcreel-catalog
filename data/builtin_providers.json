@@ -815,6 +815,10 @@
         "endpoint": "dashscope-vidu-image"
       },
       {
+        "api_model_name": "deepseek-v4.1-flash-1214",
+        "entry": "deepseek/deepseek-flash"
+      },
+      {
         "api_model_name": "pixverse/pixverse-v6-max-t2v",
         "entry": "pixverse/pixverse-v6-max-t2v",
         "endpoint": "dashscope-pixverse-video"
@@ -822,6 +826,16 @@
       {
         "api_model_name": "pixverse/pixverse-v6-max-it2v",
         "entry": "pixverse/pixverse-v6-max-it2v",
+        "endpoint": "dashscope-pixverse-video"
+      },
+      {
+        "api_model_name": "pixverse/pixverse-v7-t2v",
+        "entry": "pixverse/pixverse-v7-t2v",
+        "endpoint": "dashscope-pixverse-video"
+      },
+      {
+        "api_model_name": "pixverse/pixverse-v7-it2v",
+        "entry": "pixverse/pixverse-v7-it2v",
         "endpoint": "dashscope-pixverse-video"
       },
       {
