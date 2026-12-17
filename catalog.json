@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-17T01:26:40Z",
+  "dataset_version": "2026-12-17T01:36:05Z",
   "entries": [
     {
       "maker": "agnes",
@@ -6734,7 +6734,9 @@
       "media_type": "text",
       "display_name": "DeepSeek V4.1 Flash",
       "aliases": [
-        "deepseek-v4.1-flash"
+        "deepseek-v4.1-flash",
+        "deepseek-v4.1-flash-1214",
+        "deepseek-v4-1-flash-261214"
       ],
       "context_length": 1048576,
       "release_date": "2026-09-10",
@@ -6903,7 +6905,8 @@
         "max_output_tokens": 393216
       },
       "aliases": [
-        "deepseek-v4-1-flash-economy-261017"
+        "deepseek-v4-1-flash-economy-261017",
+        "deepseek-v4-1-flash-economy-261214"
       ]
     },
     {
@@ -16525,6 +16528,314 @@
       }
     },
     {
+      "maker": "pixverse",
+      "name": "pixverse-v7-it2v",
+      "media_type": "video",
+      "display_name": "PixVerse V7 图生视频",
+      "release_date": "2026-12-15",
+      "facts": {
+        "durations": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ],
+        "resolutions": [
+          "480p",
+          "720p",
+          "1080p",
+          "2k"
+        ],
+        "max_reference_images": 0,
+        "text_to_video": false,
+        "first_frame": true,
+        "last_frame": false,
+        "reference_audio": false
+      },
+      "price": {
+        "currency": "CNY",
+        "meters": [
+          {
+            "meter": "output_seconds",
+            "dims": [
+              "resolution",
+              "audio"
+            ],
+            "rows": [
+              {
+                "when": {
+                  "resolution": "480p",
+                  "audio": true
+                },
+                "price": 0.235
+              },
+              {
+                "when": {
+                  "resolution": "720p",
+                  "audio": true
+                },
+                "price": 0.469
+              },
+              {
+                "when": {
+                  "resolution": "1080p",
+                  "audio": true
+                },
+                "price": 0.939
+              },
+              {
+                "when": {
+                  "resolution": "2k",
+                  "audio": true
+                },
+                "price": 1.76
+              },
+              {
+                "when": {
+                  "resolution": "480p",
+                  "audio": false
+                },
+                "price": 0.235
+              },
+              {
+                "when": {
+                  "resolution": "720p",
+                  "audio": false
+                },
+                "price": 0.469
+              },
+              {
+                "when": {
+                  "resolution": "1080p",
+                  "audio": false
+                },
+                "price": 0.939
+              },
+              {
+                "when": {
+                  "resolution": "2k",
+                  "audio": false
+                },
+                "price": 1.76
+              }
+            ],
+            "defaults": {
+              "resolution": "720p",
+              "audio": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "maker": "pixverse",
+      "name": "pixverse-v7-t2v",
+      "media_type": "video",
+      "display_name": "PixVerse V7 文生视频",
+      "release_date": "2026-12-15",
+      "facts": {
+        "durations": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ],
+        "resolutions": [
+          "480p",
+          "720p",
+          "1080p",
+          "2k"
+        ],
+        "max_reference_images": 0,
+        "text_to_video": true,
+        "first_frame": false,
+        "last_frame": false,
+        "reference_audio": false
+      },
+      "price": {
+        "currency": "CNY",
+        "meters": [
+          {
+            "meter": "output_seconds",
+            "dims": [
+              "resolution",
+              "audio"
+            ],
+            "rows": [
+              {
+                "when": {
+                  "resolution": "480p",
+                  "audio": true
+                },
+                "price": 0.235
+              },
+              {
+                "when": {
+                  "resolution": "720p",
+                  "audio": true
+                },
+                "price": 0.469
+              },
+              {
+                "when": {
+                  "resolution": "1080p",
+                  "audio": true
+                },
+                "price": 0.939
+              },
+              {
+                "when": {
+                  "resolution": "2k",
+                  "audio": true
+                },
+                "price": 1.76
+              },
+              {
+                "when": {
+                  "resolution": "480p",
+                  "audio": false
+                },
+                "price": 0.235
+              },
+              {
+                "when": {
+                  "resolution": "720p",
+                  "audio": false
+                },
+                "price": 0.469
+              },
+              {
+                "when": {
+                  "resolution": "1080p",
+                  "audio": false
+                },
+                "price": 0.939
+              },
+              {
+                "when": {
+                  "resolution": "2k",
+                  "audio": false
+                },
+                "price": 1.76
+              }
+            ],
+            "defaults": {
+              "resolution": "720p",
+              "audio": false
+            }
+          }
+        ]
+      }
+    },
+    {
       "maker": "shengshu",
       "name": "vidu2.0",
       "media_type": "video",
@@ -21129,6 +21440,16 @@
           "api_model_name": "doubao-seed-evolving",
           "entry": "bytedance/doubao-seed-evolving",
           "endpoint": "ark-chat"
+        },
+        {
+          "api_model_name": "deepseek-v4-1-flash-261214",
+          "entry": "deepseek/deepseek-flash",
+          "endpoint": "ark-chat"
+        },
+        {
+          "api_model_name": "deepseek-v4-1-flash-economy-261214",
+          "entry": "deepseek/deepseek-v4.1-flash-economy",
+          "endpoint": "ark-chat"
         }
       ],
       "defaults": {
@@ -21258,6 +21579,11 @@
           "endpoint": "ark-chat"
         },
         {
+          "api_model_name": "deepseek-v4.1-flash-1214",
+          "entry": "deepseek/deepseek-flash",
+          "endpoint": "ark-chat"
+        },
+        {
           "api_model_name": "glm-5.3-flash",
           "entry": "zhipu/glm-5.3-flash",
           "endpoint": "ark-chat"
@@ -21379,6 +21705,11 @@
         {
           "api_model_name": "kimi-k3.1-pro",
           "entry": "moonshot/kimi-k3.1-pro",
+          "endpoint": "ark-chat"
+        },
+        {
+          "api_model_name": "deepseek-v4.1-flash-1214",
+          "entry": "deepseek/deepseek-flash",
           "endpoint": "ark-chat"
         },
         {
@@ -21924,6 +22255,12 @@
           "min_app_version": "0.39.1"
         },
         {
+          "api_model_name": "deepseek-v4.1-flash-1214",
+          "entry": "deepseek/deepseek-flash",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
           "api_model_name": "pixverse/pixverse-v6-max-t2v",
           "entry": "pixverse/pixverse-v6-max-t2v",
           "endpoint": "dashscope-pixverse-video",
@@ -21932,6 +22269,18 @@
         {
           "api_model_name": "pixverse/pixverse-v6-max-it2v",
           "entry": "pixverse/pixverse-v6-max-it2v",
+          "endpoint": "dashscope-pixverse-video",
+          "min_app_version": "0.39.1"
+        },
+        {
+          "api_model_name": "pixverse/pixverse-v7-t2v",
+          "entry": "pixverse/pixverse-v7-t2v",
+          "endpoint": "dashscope-pixverse-video",
+          "min_app_version": "0.39.1"
+        },
+        {
+          "api_model_name": "pixverse/pixverse-v7-it2v",
+          "entry": "pixverse/pixverse-v7-it2v",
           "endpoint": "dashscope-pixverse-video",
           "min_app_version": "0.39.1"
         },
