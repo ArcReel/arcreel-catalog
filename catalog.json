@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-18T01:27:54Z",
+  "dataset_version": "2026-12-18T01:34:17Z",
   "entries": [
     {
       "maker": "agnes",
@@ -8493,8 +8493,12 @@
     {
       "maker": "google",
       "name": "gemini-omni-1.1-flash",
+      "aliases": [
+        "gemini-omni-1.1-flash-preview"
+      ],
       "media_type": "video",
       "display_name": "Gemini Omni 1.1 Flash",
+      "shutdown_date": "2027-01-28",
       "release_date": "2026-08-27",
       "facts": {
         "durations": [
