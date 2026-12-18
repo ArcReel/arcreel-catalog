@@ -811,8 +811,10 @@
   {
     "maker": "google",
     "name": "gemini-omni-1.1-flash",
+    "aliases": ["gemini-omni-1.1-flash-preview"],
     "media_type": "video",
     "display_name": "Gemini Omni 1.1 Flash",
+    "shutdown_date": "2027-01-28",
     "release_date": "2026-08-27",
     "facts": {
       "durations": [

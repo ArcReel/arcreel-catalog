@@ -13,6 +13,7 @@
 
 - 模型版本与退役日期：https://docs.cloud.google.com/gemini/platform/models/model-versions
 - 发布说明：https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
+- Gemini Omni 1.1 Flash Preview 退役日期（版本总表未列出）：https://docs.cloud.google.com/gemini/platform/models/gemini/omni-1-1-flash
 - 定价：https://cloud.google.com/model-garden/pricing
 - Veo 3.1 Fast 4K 规格交叉核对：型号卡片（https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate）仅列 720p/1080p，而官方示例（https://googlecloudplatform.github.io/genmedia-creative-studio/core/foundation-models/veo/）、型号级吞吐量规格（https://docs.cloud.google.com/gemini/platform/models/consumption-options/provisioned-throughput/supported-models）与官方定价页均包含 4K（8 秒，$0.30/s 含音频、$0.25/s 无音频）；目录以三份官方资料为准，保留此差异说明
 
