@@ -587,343 +587,6 @@
   },
   {
     "maker": "bytedance",
-    "name": "doubao-seed-1.8",
-    "media_type": "text",
-    "display_name": "豆包 Seed 1.8",
-    "aliases": [
-      "doubao-seed-1-8-251228"
-    ],
-    "discontinued": true,
-    "release_date": "2025-12-18",
-    "shutdown_date": "2026-09-21",
-    "successor": "bytedance/doubao-seed-2.0-lite",
-    "facts": {
-      "image_input": true,
-      "structured_output": true,
-      "max_output_tokens": 32768
-    },
-    "price": {
-      "currency": "CNY",
-      "meters": [
-        {
-          "meter": "uncached_input_tokens",
-          "dims": [],
-          "rows": [
-            {
-              "when": {},
-              "price": 0.8
-            }
-          ]
-        },
-        {
-          "meter": "output_tokens",
-          "dims": [],
-          "rows": [
-            {
-              "when": {},
-              "price": 2.0
-            }
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "maker": "bytedance",
-    "name": "doubao-seed-1-6-251015",
-    "media_type": "text",
-    "display_name": "Seed 1.6",
-    "context_length": 256000,
-    "release_date": "2025-10-15",
-    "shutdown_date": "2026-09-21",
-    "successor": "bytedance/doubao-seed-2.0-lite",
-    "facts": {
-      "image_input": true,
-      "structured_output": true,
-      "max_output_tokens": 64000
-    },
-    "price": {
-      "currency": "CNY",
-      "meters": [
-        {
-          "meter": "uncached_input_tokens",
-          "dims": [
-            "context_tier"
-          ],
-          "rows": [
-            {
-              "when": {
-                "context_tier": 0
-              },
-              "price": 0.8
-            },
-            {
-              "when": {
-                "context_tier": 32000
-              },
-              "price": 1.2
-            },
-            {
-              "when": {
-                "context_tier": 128000
-              },
-              "price": 2.4
-            }
-          ]
-        },
-        {
-          "meter": "cache_read_tokens",
-          "dims": [
-            "context_tier"
-          ],
-          "rows": [
-            {
-              "when": {
-                "context_tier": 0
-              },
-              "price": 0.16
-            },
-            {
-              "when": {
-                "context_tier": 32000
-              },
-              "price": 1.2
-            },
-            {
-              "when": {
-                "context_tier": 128000
-              },
-              "price": 2.4
-            }
-          ]
-        },
-        {
-          "meter": "output_tokens",
-          "dims": [
-            "context_tier"
-          ],
-          "rows": [
-            {
-              "when": {
-                "context_tier": 0
-              },
-              "price": 8.0
-            },
-            {
-              "when": {
-                "context_tier": 32000
-              },
-              "price": 16.0
-            },
-            {
-              "when": {
-                "context_tier": 128000
-              },
-              "price": 24.0
-            }
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "maker": "bytedance",
-    "name": "doubao-seed-1-6-flash-250828",
-    "media_type": "text",
-    "display_name": "Seed 1.6 Flash",
-    "context_length": 256000,
-    "release_date": "2025-08-28",
-    "shutdown_date": "2026-09-21",
-    "successor": "bytedance/doubao-seed-2.0-mini",
-    "facts": {
-      "image_input": true,
-      "structured_output": true,
-      "max_output_tokens": 32000
-    },
-    "price": {
-      "currency": "CNY",
-      "meters": [
-        {
-          "meter": "uncached_input_tokens",
-          "dims": [
-            "context_tier"
-          ],
-          "rows": [
-            {
-              "when": {
-                "context_tier": 0
-              },
-              "price": 0.15
-            },
-            {
-              "when": {
-                "context_tier": 32000
-              },
-              "price": 0.3
-            },
-            {
-              "when": {
-                "context_tier": 128000
-              },
-              "price": 0.6
-            }
-          ]
-        },
-        {
-          "meter": "cache_read_tokens",
-          "dims": [
-            "context_tier"
-          ],
-          "rows": [
-            {
-              "when": {
-                "context_tier": 0
-              },
-              "price": 0.03
-            },
-            {
-              "when": {
-                "context_tier": 32000
-              },
-              "price": 0.3
-            },
-            {
-              "when": {
-                "context_tier": 128000
-              },
-              "price": 0.6
-            }
-          ]
-        },
-        {
-          "meter": "output_tokens",
-          "dims": [
-            "context_tier"
-          ],
-          "rows": [
-            {
-              "when": {
-                "context_tier": 0
-              },
-              "price": 1.5
-            },
-            {
-              "when": {
-                "context_tier": 32000
-              },
-              "price": 3.0
-            },
-            {
-              "when": {
-                "context_tier": 128000
-              },
-              "price": 6.0
-            }
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "maker": "bytedance",
-    "name": "doubao-seed-1-6-vision-250815",
-    "media_type": "text",
-    "display_name": "Seed 1.6 Vision",
-    "context_length": 256000,
-    "release_date": "2025-08-15",
-    "shutdown_date": "2026-09-21",
-    "successor": "bytedance/doubao-seed-2.0-lite",
-    "facts": {
-      "image_input": true,
-      "structured_output": true,
-      "max_output_tokens": 32000
-    },
-    "price": {
-      "currency": "CNY",
-      "meters": [
-        {
-          "meter": "uncached_input_tokens",
-          "dims": [
-            "context_tier"
-          ],
-          "rows": [
-            {
-              "when": {
-                "context_tier": 0
-              },
-              "price": 0.8
-            },
-            {
-              "when": {
-                "context_tier": 32000
-              },
-              "price": 1.2
-            },
-            {
-              "when": {
-                "context_tier": 128000
-              },
-              "price": 2.4
-            }
-          ]
-        },
-        {
-          "meter": "cache_read_tokens",
-          "dims": [
-            "context_tier"
-          ],
-          "rows": [
-            {
-              "when": {
-                "context_tier": 0
-              },
-              "price": 0.16
-            },
-            {
-              "when": {
-                "context_tier": 32000
-              },
-              "price": 1.2
-            },
-            {
-              "when": {
-                "context_tier": 128000
-              },
-              "price": 2.4
-            }
-          ]
-        },
-        {
-          "meter": "output_tokens",
-          "dims": [
-            "context_tier"
-          ],
-          "rows": [
-            {
-              "when": {
-                "context_tier": 0
-              },
-              "price": 8.0
-            },
-            {
-              "when": {
-                "context_tier": 32000
-              },
-              "price": 16.0
-            },
-            {
-              "when": {
-                "context_tier": 128000
-              },
-              "price": 24.0
-            }
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "maker": "bytedance",
     "name": "doubao-seedream-5-5",
     "media_type": "image",
     "display_name": "Seedream 5.5",
@@ -1120,86 +783,6 @@
               "price": 0.2
             }
           ]
-        }
-      ]
-    }
-  },
-  {
-    "maker": "bytedance",
-    "name": "doubao-seedance-1.5-pro",
-    "media_type": "video",
-    "display_name": "Seedance 1.5 Pro",
-    "aliases": [
-      "doubao-seedance-1-5-pro-251215"
-    ],
-    "discontinued": true,
-    "shutdown_date": "2026-09-21",
-    "successor": "bytedance/doubao-seedance-2.0-mini",
-    "facts": {
-      "durations": [
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "resolutions": [
-        "480p",
-        "720p",
-        "1080p"
-      ],
-      "max_reference_images": 0,
-      "text_to_video": true,
-      "first_frame": true,
-      "last_frame": true
-    },
-    "price": {
-      "currency": "CNY",
-      "meters": [
-        {
-          "meter": "video_tokens",
-          "dims": [
-            "service_tier",
-            "audio"
-          ],
-          "rows": [
-            {
-              "when": {
-                "service_tier": "standard",
-                "audio": true
-              },
-              "price": 16.0
-            },
-            {
-              "when": {
-                "service_tier": "standard",
-                "audio": false
-              },
-              "price": 8.0
-            },
-            {
-              "when": {
-                "service_tier": "flex",
-                "audio": true
-              },
-              "price": 8.0
-            },
-            {
-              "when": {
-                "service_tier": "flex",
-                "audio": false
-              },
-              "price": 4.0
-            }
-          ],
-          "defaults": {
-            "service_tier": "standard",
-            "audio": true
-          }
         }
       ]
     }
@@ -1695,6 +1278,118 @@
                 "input_video": true
               },
               "price": 28.0
+            }
+          ],
+          "defaults": {
+            "resolution": "720p",
+            "input_video": false
+          }
+        }
+      ]
+    }
+  },
+  {
+    "maker": "bytedance",
+    "name": "doubao-seedance-2.6",
+    "media_type": "video",
+    "display_name": "Seedance 2.6",
+    "aliases": [
+      "doubao-seedance-2-6-261215"
+    ],
+    "facts": {
+      "durations": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "resolutions": [
+        "720p",
+        "1080p",
+        "4k"
+      ],
+      "max_reference_images": 30,
+      "text_to_video": true,
+      "first_frame": true,
+      "last_frame": true,
+      "reference_audio": true,
+      "max_reference_audio_count": 10,
+      "max_reference_audio_total_seconds": 30.0
+    },
+    "price": {
+      "currency": "CNY",
+      "meters": [
+        {
+          "meter": "video_tokens",
+          "dims": [
+            "resolution",
+            "input_video"
+          ],
+          "rows": [
+            {
+              "when": {
+                "resolution": "720p",
+                "input_video": false
+              },
+              "price": 70.0
+            },
+            {
+              "when": {
+                "resolution": "720p",
+                "input_video": true
+              },
+              "price": 42.0
+            },
+            {
+              "when": {
+                "resolution": "1080p",
+                "input_video": false
+              },
+              "price": 77.0
+            },
+            {
+              "when": {
+                "resolution": "1080p",
+                "input_video": true
+              },
+              "price": 46.0
+            },
+            {
+              "when": {
+                "resolution": "4k",
+                "input_video": false
+              },
+              "price": 31.0
+            },
+            {
+              "when": {
+                "resolution": "4k",
+                "input_video": true
+              },
+              "price": 19.0
             }
           ],
           "defaults": {
