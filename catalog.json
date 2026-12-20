@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-20T01:26:46Z",
+  "dataset_version": "2026-12-20T01:34:04Z",
   "entries": [
     {
       "maker": "agnes",
@@ -6069,6 +6069,118 @@
                   "input_video": true
                 },
                 "price": 28.0
+              }
+            ],
+            "defaults": {
+              "resolution": "720p",
+              "input_video": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "maker": "bytedance",
+      "name": "doubao-seedance-2.6",
+      "media_type": "video",
+      "display_name": "Seedance 2.6",
+      "aliases": [
+        "doubao-seedance-2-6-261215"
+      ],
+      "facts": {
+        "durations": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "resolutions": [
+          "720p",
+          "1080p",
+          "4k"
+        ],
+        "max_reference_images": 30,
+        "text_to_video": true,
+        "first_frame": true,
+        "last_frame": true,
+        "reference_audio": true,
+        "max_reference_audio_count": 10,
+        "max_reference_audio_total_seconds": 30.0
+      },
+      "price": {
+        "currency": "CNY",
+        "meters": [
+          {
+            "meter": "video_tokens",
+            "dims": [
+              "resolution",
+              "input_video"
+            ],
+            "rows": [
+              {
+                "when": {
+                  "resolution": "720p",
+                  "input_video": false
+                },
+                "price": 70.0
+              },
+              {
+                "when": {
+                  "resolution": "720p",
+                  "input_video": true
+                },
+                "price": 42.0
+              },
+              {
+                "when": {
+                  "resolution": "1080p",
+                  "input_video": false
+                },
+                "price": 77.0
+              },
+              {
+                "when": {
+                  "resolution": "1080p",
+                  "input_video": true
+                },
+                "price": 46.0
+              },
+              {
+                "when": {
+                  "resolution": "4k",
+                  "input_video": false
+                },
+                "price": 31.0
+              },
+              {
+                "when": {
+                  "resolution": "4k",
+                  "input_video": true
+                },
+                "price": 19.0
               }
             ],
             "defaults": {
@@ -21058,6 +21170,12 @@
         {
           "api_model_name": "doubao-seedance-2-5-flash-261115",
           "entry": "bytedance/doubao-seedance-2.5-flash",
+          "endpoint": "ark-seedance-2-5",
+          "min_app_version": "0.35.1"
+        },
+        {
+          "api_model_name": "doubao-seedance-2-6-261215",
+          "entry": "bytedance/doubao-seedance-2.6",
           "endpoint": "ark-seedance-2-5",
           "min_app_version": "0.35.1"
         },
