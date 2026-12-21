@@ -23,7 +23,7 @@ from collections.abc import Iterable, Mapping
 from dataclasses import dataclass, field
 from datetime import date, timedelta
 
-from arcreel_catalog_core import endpoints, normalize_model_name
+from arcreel_catalog_core import REASONING_EFFORTS, endpoints, normalize_model_name
 
 # 上游 cost 字段 → 计量项。各项单价都按每百万 token 标价，与 ArcReel 的 token 类计量项一致。
 COST_METERS = {
@@ -313,14 +313,25 @@ def _ordered(entry: Mapping) -> dict:
     return {**head, **{key: value for key, value in entry.items() if key not in head}}
 
 
-def apply_reasoning_efforts(entries: list[dict], efforts: Mapping[str, list[str]]) -> None:
-    """按合并后的文本条目主名补齐推理档位，保留人工条目显式声明的空列表。"""
+def apply_reasoning_efforts(entries: list[dict], efforts: Mapping[str, list[str]], warnings: list[str]) -> None:
+    """按合并后的文本条目主名补齐推理档位。上游可能删掉模型，找不到条目时只警告。"""
+    if not isinstance(efforts, Mapping):
+        raise ValueError("reasoning_efforts: 应为按 maker/name 索引的对象")
     text = {f"{entry['maker']}/{entry['name']}": entry for entry in entries if entry["media_type"] == "text"}
-    unknown = sorted(efforts.keys() - text.keys())
-    if unknown:
-        raise ValueError(f"reasoning_efforts: 找不到对应的文本条目 {unknown}")
     for key, levels in efforts.items():
-        entry = text[key]
+        if not isinstance(key, str) or key.count("/") != 1 or not all(part.strip() for part in key.split("/")):
+            raise ValueError(f"reasoning_efforts: 键 {key!r} 应为 maker/name")
+        if not isinstance(levels, list):
+            raise ValueError(f"reasoning_efforts: {key} 的档位应为列表")
+        for level in levels:
+            if not isinstance(level, str) or level not in REASONING_EFFORTS:
+                raise ValueError(f"reasoning_efforts: {key} 含未知的推理强度档位 {level!r}")
+        if len(levels) != len(set(levels)):
+            raise ValueError(f"reasoning_efforts: {key} 的档位重复 {levels}")
+        entry = text.get(key)
+        if entry is None:
+            warnings.append(f"reasoning_efforts: {key} 没有对应的文本条目，跳过")
+            continue
         facts = entry.get("facts", {})
         if "reasoning_efforts" not in facts:
             entry["facts"] = {**facts, "reasoning_efforts": levels}
@@ -472,7 +483,7 @@ def build_catalog(
         candidates += found
         folded |= {(source["provider"], dated) for candidate in found for dated in candidate.dated}
     entries = compose_entries(human_entries, candidates, relay_names(upstreams), warnings)
-    apply_reasoning_efforts(entries, rules.get("reasoning_efforts", {}))
+    apply_reasoning_efforts(entries, rules.get("reasoning_efforts", {}), warnings)
     entries, expired = apply_lifecycle(entries, today)
     listings = compose_listings(providers, upstreams, entries, expired, rules, folded, warnings)
     return BuildResult({"entries": entries, "builtin_providers": listings}, warnings)

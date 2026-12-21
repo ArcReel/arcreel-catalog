@@ -26,7 +26,9 @@
 
 - `makers` 中每个上游供应商的纯文本模型生成一个条目。币种不是厂商主站币种、或计价方式无法表达（如推理 token 另价、峰谷价）时，条目照常发布，但不带价格。代售的其他厂商模型（`canonical_model_id` 属于别家）不在这里建条目；上游没有标出 `canonical_model_id` 的，用该来源的 `exclude` 按名字排除。
 - 人工条目优先：自动条目的名字归一化后与人工条目的官方模型名或模型别名相同时，只保留人工条目，自动条目的名字并入它的模型别名。
-- 推理强度：合并别名后、过滤过期条目前，按 `data/reasoning_efforts.json` 补齐 `facts.reasoning_efforts`。人工条目已写的值优先。`[]` 表示不支持调节，缺省表示未知。只补档位时无需复制价格或上下文长度，这些字段仍随上游更新。键必须指向文本条目主名，别名、拼写错误或已删除的条目会导致构建失败。
+- 推理强度：合并别名后、过滤过期条目前，按 `data/reasoning_efforts.json` 补齐 `facts.reasoning_efforts`，人工条目已写的值优先。`[]` 表示不支持调节，缺省表示未知。只补档位时，价格和上下文长度仍随上游更新。
+  - 键为 `厂商/官方模型名`，两段都不能为空。值为格式包允许的档位列表，不能重复。格式或档位有误时构建失败；找不到对应的文本条目主名时只警告并跳过。
+  - 巡检用 `missing-reasoning-effort` 列出内置供应商清单里档位未知的现役文本模型，用 `stale-reasoning-effort` 列出没有对应发布条目或人工条目已写明档位的键。
 - 模型别名：与主名价格、能力都相同的日期快照名（如 `claude-opus-4-5-20251101`），以及各中转站以 `canonical_model_id` 指向该模型、形如「前缀 + 原名」的命名（如 `databricks-gpt-5-4`）。与其他条目冲突的生成别名丢弃。下线时间不同的型号不能互为模型别名：把旧型号写成独立的人工条目，构建不会再把它并入现役条目。
 - 上线日期：文本条目取上游的 `release_date`（只收完整的 `YYYY-MM-DD`）。人工条目写了上线日期时以人工的为准，没写时取同名上游模型的。
 - 内置供应商清单 = 人工清单 + `upstream` 中满足条件的文本模型：发布日期不早于 `listing_min_release_date`、不匹配 `listing_exclude` 与 `exclude`、名字能对应到条目；对应的条目已下线、但没有关停日期时不列入。同一 API 模型名以人工清单为准；供应商模型倍率与最低应用版本写在人工清单里。默认模型请留在人工清单里，免得上游变化把它移出清单。
@@ -43,14 +45,14 @@
 
 ## 模型巡检
 
-厂商的上新、下线与价格变化，由每日一次的模型巡检跟进：新模型、关停日期、后继、上线日期、价格，以及过期人工数据的清理。巡检是 Claude 按 [`.claude/skills/model-sweep/SKILL.md`](.claude/skills/model-sweep/SKILL.md) 执行的无人值守任务。它读 [LiteLLM](https://github.com/BerriAI/litellm)、models.dev、basellm 的信号，用官方资料核实事实并按[后继规则](.claude/skills/model-sweep/SKILL.md#后继)推荐替代模型。产出一个数据 PR，`Check catalog` 通过后合并；需要新调用端点的模型和需要人裁决的事项，在 ArcReel 仓库开 `needs-triage` issue。
+厂商的上新、下线与价格变化，由每日一次的模型巡检跟进：新模型、关停日期、后继、上线日期、推理强度、价格，以及过期人工数据的清理。巡检是 Claude 按 [`.claude/skills/model-sweep/SKILL.md`](.claude/skills/model-sweep/SKILL.md) 执行的无人值守任务。它读 [LiteLLM](https://github.com/BerriAI/litellm)、models.dev、basellm 的信号，用官方资料核实事实并按[后继规则](.claude/skills/model-sweep/SKILL.md#后继)推荐替代模型。产出一个数据 PR，`Check catalog` 通过后合并；需要新调用端点的模型和需要人裁决的事项，在 ArcReel 仓库开 `needs-triage` issue。
 
 定时任务：
 
 - 位置：维护者 claude.ai 账号下的 Claude Code 云端定时任务「arcreel-catalog 每日模型巡检」，每天运行一次，prompt 首行为 `/model-sweep`。
 - 源仓库：`ArcReel/arcreel-catalog`，以及用于读取调用通道代码、开 issue 的 `ArcReel/ArcReel`。
 - 权限：经云端 GitHub 代理，以维护者身份推送 `model-sweep/` 分支、创建与合并 PR，并在两个仓库开 issue 与评论。代理只支持 REST，所以 skill 里的 GitHub 操作都用 `gh api`。
-- 网络：运行环境需要能访问各厂商官方页面，以及 `models.dev`、`basellm.github.io` 与 `raw.githubusercontent.com`。
+- 网络：运行环境需要能访问各厂商官方页面，以及 `models.dev`、`basellm.github.io`、`raw.githubusercontent.com` 与 `api.github.com`。
 
 ## 本地运行
 
@@ -60,10 +62,10 @@
 uv run python -m pytest                            # 构建脚本的测试，离线
 uv run python -m catalog_build build --check-only  # 抓取上游并完整构建、校验，不写文件；PR 检查同口径
 uv run python -m catalog_build build               # 同上，有变化时写出 catalog.json 与 manifest.json
-uv run python -m catalog_build signals             # 列出模型巡检的信号（抓取上游与 LiteLLM）
+uv run python -m catalog_build signals             # 列出模型巡检的信号（抓取上游、LiteLLM 与 ArcReel 最新发布版本）
 ```
 
-`build` 可以用 `--basellm`、`--models-dev` 指向本地文件离线构建，`--app-release` 指向本地的 release JSON（含 `tag_name`）。读取 ArcReel 最新发布版本时，环境变量 `GITHUB_TOKEN` 或 `GH_TOKEN` 存在就带上认证，没有也能匿名读取。校验器依赖取 ArcReel `main` 上的 `arcreel-catalog-core`；仓库不提交 `uv.lock`，本地需要更新校验器时运行 `uv lock --upgrade-package arcreel-catalog-core`。
+`build` 和 `signals` 都可以用 `--basellm`、`--models-dev` 指向本地文件，`--app-release` 指向本地的 release JSON（含 `tag_name`）。离线巡检还要用 `--litellm` 指向本地价格文件。读不到最新发布版本时，巡检推理强度只查没有最低应用版本的清单项。读取 ArcReel 最新发布版本时，环境变量 `GITHUB_TOKEN` 或 `GH_TOKEN` 存在就带上认证，没有也能匿名读取。校验器依赖取 ArcReel `main` 上的 `arcreel-catalog-core`；仓库不提交 `uv.lock`，本地需要更新校验器时运行 `uv lock --upgrade-package arcreel-catalog-core`。
 
 ---
 

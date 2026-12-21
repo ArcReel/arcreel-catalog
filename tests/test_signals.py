@@ -164,3 +164,60 @@ def test_human_entry_without_release_date_is_reported() -> None:
     undated = {key: value for key, value in VEO.items() if key != "release_date"}
 
     assert signals(human=[VEO, undated | {"name": "veo-u"}])["missing-release-date"] == ["google/veo-u"]
+
+
+def test_missing_reasoning_effort_only_for_active_listed_text_without_known_levels() -> None:
+    names = ["auto", "excluded", "configured", "fixed"]
+    upstream = {"openai": {"models": {name: text_model(name) for name in names}}}
+    rules = {**RULES, "reasoning_efforts": {"openai/configured": ["high"], "openai/fixed": []}}
+    human = [
+        text_entry("manual"),
+        text_entry("explicit", facts={"reasoning_efforts": []}),
+        text_entry("retiring", shutdown_date="2027-01-01"),
+        text_entry("retired", discontinued=True),
+        text_entry("veo-x", maker="google"),
+        VEO,
+    ]
+    providers = {
+        "direct": {"upstream": ["openai"], "exclude": ["excluded"]},
+        "relay": {
+            "models": [
+                {"api_model_name": "alias", "entry": "openai/auto"},
+                {"api_model_name": "veo-x", "entry": "google/veo-x", "media_type": "video"},
+                *[
+                    {"api_model_name": name, "entry": f"openai/{name}"}
+                    for name in ("manual", "explicit", "retiring", "retired")
+                ],
+            ]
+        },
+    }
+
+    found = collect_signals([upstream], rules, human, providers, {}, today=TODAY)
+
+    assert [(s.subject, s.detail) for s in found if s.kind == "missing-reasoning-effort"] == [
+        ("openai/auto", "direct、relay"),
+        ("openai/manual", "relay"),
+    ]
+
+
+def test_stale_reasoning_effort_distinguishes_unpublished_and_overridden_keys() -> None:
+    upstream = {"openai": {"models": {"auto": text_model("auto"), "expired": text_model("expired")}}}
+    human = [
+        text_entry("expired", shutdown_date="2026-08-06"),  # 关停满 90 天，上游仍有同名模型
+        text_entry("kept", shutdown_date="2026-08-07"),
+        text_entry("explicit", facts={"reasoning_efforts": []}),
+        text_entry("manual"),
+        VEO,
+    ]
+    keys = ["auto", "expired", "kept", "explicit", "manual", "gone"]
+    efforts = {f"openai/{name}": ["high"] for name in keys}
+    efforts["google/veo-x"] = []
+
+    found = collect_signals([upstream], {**RULES, "reasoning_efforts": efforts}, human, {}, {}, today=TODAY)
+
+    assert {s.subject: s.detail for s in found if s.kind == "stale-reasoning-effort"} == {
+        "google/veo-x": "发布的文本条目中没有这个主名",
+        "openai/expired": "发布的文本条目中没有这个主名",
+        "openai/gone": "发布的文本条目中没有这个主名",
+        "openai/explicit": "人工条目已写明 facts.reasoning_efforts",
+    }
