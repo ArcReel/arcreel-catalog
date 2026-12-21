@@ -313,6 +313,19 @@ def _ordered(entry: Mapping) -> dict:
     return {**head, **{key: value for key, value in entry.items() if key not in head}}
 
 
+def apply_reasoning_efforts(entries: list[dict], efforts: Mapping[str, list[str]]) -> None:
+    """按合并后的文本条目主名补齐推理档位，保留人工条目显式声明的空列表。"""
+    text = {f"{entry['maker']}/{entry['name']}": entry for entry in entries if entry["media_type"] == "text"}
+    unknown = sorted(efforts.keys() - text.keys())
+    if unknown:
+        raise ValueError(f"reasoning_efforts: 找不到对应的文本条目 {unknown}")
+    for key, levels in efforts.items():
+        entry = text[key]
+        facts = entry.get("facts", {})
+        if "reasoning_efforts" not in facts:
+            entry["facts"] = {**facts, "reasoning_efforts": levels}
+
+
 def apply_lifecycle(entries: list[dict], today: date) -> tuple[list[dict], list[dict]]:
     """按关停日期落实生命周期，返回 ``(继续发布的条目, 过了保留期的条目)``。
 
@@ -458,9 +471,9 @@ def build_catalog(
         found = text_candidates(upstreams, source, human_owners, warnings)
         candidates += found
         folded |= {(source["provider"], dated) for candidate in found for dated in candidate.dated}
-    entries, expired = apply_lifecycle(
-        compose_entries(human_entries, candidates, relay_names(upstreams), warnings), today
-    )
+    entries = compose_entries(human_entries, candidates, relay_names(upstreams), warnings)
+    apply_reasoning_efforts(entries, rules.get("reasoning_efforts", {}))
+    entries, expired = apply_lifecycle(entries, today)
     listings = compose_listings(providers, upstreams, entries, expired, rules, folded, warnings)
     return BuildResult({"entries": entries, "builtin_providers": listings}, warnings)
 

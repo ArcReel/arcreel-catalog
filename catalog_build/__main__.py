@@ -97,8 +97,9 @@ def report_withheld(withheld: Sequence[Mapping]) -> None:
 
 
 def load_human_data(data_dir: Path) -> tuple[dict, list[dict], dict]:
-    """人工维护的数据：上游规则、按模型厂商分文件的条目、内置供应商配置。"""
+    """人工维护的数据：上游规则、推理强度档位、按模型厂商分文件的条目、内置供应商配置。"""
     rules = json.loads((data_dir / "upstream.json").read_bytes())
+    rules["reasoning_efforts"] = json.loads((data_dir / "reasoning_efforts.json").read_bytes())
     entries = [
         entry for path in sorted((data_dir / "entries").glob("*.json")) for entry in json.loads(path.read_bytes())
     ]

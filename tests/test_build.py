@@ -6,6 +6,7 @@ from datetime import date
 
 import pytest
 
+from catalog_build.__main__ import ROOT, load_human_data
 from catalog_build.build import build_catalog, convert_price, withhold_unreleased
 
 OPENAI = {"provider": "openai", "maker": "openai", "currency": "USD", "canonical": "openai"}
@@ -104,6 +105,75 @@ def test_basellm_wins_and_models_dev_fills_gaps() -> None:
     assert entries["gpt-a"]["facts"] == {"image_input": True, "structured_output": True, "max_output_tokens": 128000}
     assert entries["gpt-a"]["context_length"] == 400000
     assert set(entries) == {"gpt-a", "gpt-b"}
+
+
+def test_catalog_reasoning_efforts_apply_to_generated_text_models() -> None:
+    config, _, _ = load_human_data(ROOT / "data")
+    xhigh = ["low", "medium", "high", "xhigh"]
+    expected = {
+        "google/gemini-4-neon": xhigh,
+        "google/gemini-4-hydrogen": xhigh,
+        "google/gemini-helium": xhigh,
+        "anthropic/claude-opus-4-6": ["low", "medium", "high", "max"],
+        "anthropic/claude-opus-5": [*xhigh, "max"],
+        "openai/gpt-4o": [],
+        "openai/gpt-5.2": xhigh,
+        "openai/gpt-5.2-pro": ["medium", "high", "xhigh"],
+        "openai/gpt-6.3-astra": xhigh,
+    }
+    upstream = {}
+    for key in expected:
+        maker, name = key.split("/")
+        upstream.setdefault(maker, {"models": {}})["models"][name] = model(name)
+    makers = [source for source in config["makers"] if source["provider"] in upstream]
+    overlay = {key: config["reasoning_efforts"][key] for key in expected}
+
+    entries = by_name(build_catalog([upstream], rules(*makers, reasoning_efforts=overlay), [], {}, today=TODAY))
+
+    for key, levels in expected.items():
+        assert entries[key.split("/")[1]]["facts"]["reasoning_efforts"] == levels
+
+
+def test_reasoning_efforts_follow_upstream_price_and_limits_after_alias_folding() -> None:
+    config = rules(OPENAI, reasoning_efforts={"openai/gpt-a": ["high"]})
+    for index, (price, context, output) in enumerate([(1, 10000, 2000), (2, 20000, 4000)]):
+        data = model("A", cost={"input": price, "output": 4}, limit={"context": context, "output": output})
+        upstreams = [{}, {}]
+        upstreams[index] = {"openai": {"models": {"gpt-a": data, "gpt-a-2026-01-01": data}}}
+        entries = by_name(build_catalog(upstreams, config, [], {}, today=TODAY))
+
+        entry = entries["gpt-a"]
+        assert entry["aliases"] == ["gpt-a-2026-01-01"]
+        assert entry["facts"]["reasoning_efforts"] == ["high"]
+        assert entry["facts"]["max_output_tokens"] == output
+        assert entry["context_length"] == context
+        assert meters(entry["price"])["uncached_input_tokens"] == [({}, price)]
+
+
+@pytest.mark.parametrize("levels", [[], ["low", "high", "max"]])
+def test_explicit_human_reasoning_efforts_win_and_missing_ones_are_filled(levels: list[str]) -> None:
+    explicit = human("kimi-k3-256k", maker="moonshot", facts={"reasoning_efforts": levels})
+    missing = human("gpt-a")
+    config = rules(reasoning_efforts={"moonshot/kimi-k3-256k": ["medium"], "openai/gpt-a": []})
+
+    entries = by_name(build_catalog([], config, [explicit, missing], {}, today=TODAY))
+
+    assert entries["kimi-k3-256k"]["facts"]["reasoning_efforts"] == levels
+    assert entries["gpt-a"]["facts"] == {**missing["facts"], "reasoning_efforts": []}
+    assert "reasoning_efforts" not in missing["facts"]
+
+
+@pytest.mark.parametrize("key", ["openai/typo", "openai/alias", "openai/image", "other/gpt-a"])
+def test_reasoning_efforts_require_an_exact_text_entry(key: str) -> None:
+    entries = [human("gpt-a", aliases=["alias"]), human("image", media_type="image")]
+    with pytest.raises(ValueError, match=key):
+        build_catalog([], rules(reasoning_efforts={key: []}), entries, {}, today=TODAY)
+
+
+def test_retention_does_not_turn_a_valid_reasoning_effort_key_into_a_build_failure() -> None:
+    config = rules(reasoning_efforts={"openai/gpt-a": []})
+    expired = human("gpt-a", shutdown_date="2026-01-01")
+    assert not by_name(build_catalog([], config, [expired], {}, today=TODAY))
 
 
 def test_only_native_text_models_become_entries() -> None:

@@ -96,6 +96,7 @@ def cli_args(tmp_path: Path, *, listing: list[dict] = (), release: str | None = 
             }
         )
     )
+    (data / "reasoning_efforts.json").write_text(json.dumps({"openai/gpt-b": ["low", "high"]}))
     (data / "builtin_providers.json").write_text(
         json.dumps({"openai": {"upstream": ["openai"], "models": list(listing), "defaults": {"text": "gpt-b"}}})
     )
@@ -135,6 +136,8 @@ def test_cli_builds_from_local_files(tmp_path: Path) -> None:
     assert main(args) == 0
     catalog = published(out)
     assert [entry["name"] for entry in catalog["entries"]] == ["agnes-1", "gpt-b", "gpt-c"]
+    assert catalog["entries"][1]["facts"]["reasoning_efforts"] == ["low", "high"]
+    assert "reasoning_efforts" not in catalog["entries"][2]["facts"]
     assert catalog["builtin_providers"]["openai"]["models"] == [
         {"api_model_name": "gpt-b", "entry": "openai/gpt-b", "endpoint": "openai-responses"},
         {"api_model_name": "gpt-c", "entry": "openai/gpt-c", "endpoint": "openai-responses"},
