@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-21T01:29:24Z",
+  "dataset_version": "2026-12-21T06:55:15Z",
   "entries": [
     {
       "maker": "agnes",
@@ -1861,7 +1861,7 @@
       "context_length": 32768,
       "facts": {
         "image_input": false,
-        "structured_output": false,
+        "structured_output": true,
         "max_output_tokens": 32768
       }
     },
@@ -2183,8 +2183,8 @@
       "media_type": "text",
       "display_name": "Qwen3.5 122B-A10B",
       "aliases": [
-        "qwen35-122b-a10b",
-        "databricks-qwen35-122b-a10b"
+        "databricks-qwen35-122b-a10b",
+        "qwen35-122b-a10b"
       ],
       "context_length": 262144,
       "release_date": "2026-02-23",
@@ -2778,8 +2778,8 @@
       "display_name": "Qwen4 35B-A3B",
       "aliases": [
         "morph-qwen4-35b-a3b",
-        "qwen-4-35b-a3b",
-        "oathbreaker-qwen4-35b-a3b"
+        "oathbreaker-qwen4-35b-a3b",
+        "qwen-4-35b-a3b"
       ],
       "context_length": 1000000,
       "release_date": "2026-12-04",
@@ -3340,17 +3340,24 @@
       "media_type": "text",
       "display_name": "Claude Fable 5",
       "aliases": [
-        "anthropic-claude-fable-5",
         "databricks-claude-fable-5",
-        "us.anthropic.claude-fable-5",
-        "global.anthropic.claude-fable-5"
+        "anthropic-claude-fable-5",
+        "global.anthropic.claude-fable-5",
+        "us.anthropic.claude-fable-5"
       ],
       "context_length": 1000000,
       "release_date": "2026-06-07",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -3414,17 +3421,24 @@
       "media_type": "text",
       "display_name": "Claude Fable 5.1",
       "aliases": [
-        "anthropic-claude-fable-5.1",
         "databricks-claude-fable-5-1",
-        "global.anthropic.claude-fable-5-1",
-        "us.anthropic.claude-fable-5-1"
+        "anthropic-claude-fable-5.1",
+        "us.anthropic.claude-fable-5-1",
+        "global.anthropic.claude-fable-5-1"
       ],
       "context_length": 1000000,
       "release_date": "2026-09-01",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -3488,17 +3502,24 @@
       "media_type": "text",
       "display_name": "Claude Fable 5.2",
       "aliases": [
-        "anthropic-claude-fable-5.2",
         "system.ai.claude-fable-5-2",
-        "global.anthropic.claude-fable-5-2",
-        "us.anthropic.claude-fable-5-2"
+        "anthropic-claude-fable-5.2",
+        "us.anthropic.claude-fable-5-2",
+        "global.anthropic.claude-fable-5-2"
       ],
       "context_length": 1000000,
       "release_date": "2026-11-09",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -3563,15 +3584,16 @@
       "display_name": "Claude Haiku 4.5",
       "aliases": [
         "claude-haiku-4-5-20251001",
-        "anthropic-claude-haiku-4.5",
-        "databricks-claude-haiku-4-5"
+        "databricks-claude-haiku-4-5",
+        "anthropic-claude-haiku-4.5"
       ],
       "context_length": 200000,
       "release_date": "2025-10-15",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 64000
+        "max_output_tokens": 64000,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "USD",
@@ -3637,20 +3659,27 @@
       "aliases": [
         "databricks-claude-haiku-5-5",
         "global.anthropic.claude-haiku-5-5",
-        "in.anthropic.claude-haiku-5-5",
-        "jp.anthropic.claude-haiku-5-5",
-        "ca.anthropic.claude-haiku-5-5",
         "us.anthropic.claude-haiku-5-5",
-        "au.anthropic.claude-haiku-5-5",
         "eu.anthropic.claude-haiku-5-5",
-        "anthropic.claude-haiku-5-5"
+        "jp.anthropic.claude-haiku-5-5",
+        "anthropic.claude-haiku-5-5",
+        "au.anthropic.claude-haiku-5-5",
+        "in.anthropic.claude-haiku-5-5",
+        "ca.anthropic.claude-haiku-5-5"
       ],
       "context_length": 1000000,
       "release_date": "2026-10-07",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -3765,9 +3794,9 @@
       "display_name": "Claude Opus 4.5",
       "aliases": [
         "claude-opus-4-5-20251101",
-        "anthropic-claude-opus-4.5",
+        "claude-opus4-5",
         "databricks-claude-opus-4-5",
-        "claude-opus4-5"
+        "anthropic-claude-opus-4.5"
       ],
       "context_length": 200000,
       "release_date": "2025-11-24",
@@ -3776,7 +3805,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 64000
+        "max_output_tokens": 64000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -3840,16 +3874,22 @@
       "media_type": "text",
       "display_name": "Claude Opus 4.6",
       "aliases": [
-        "anthropic-claude-opus-4.6",
+        "claude-opus4-6",
         "databricks-claude-opus-4-6",
-        "claude-opus4-6"
+        "anthropic-claude-opus-4.6"
       ],
       "context_length": 1000000,
       "release_date": "2026-02-04",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -3913,21 +3953,28 @@
       "media_type": "text",
       "display_name": "Claude Opus 4.7",
       "aliases": [
-        "anthropic-claude-opus-4.7",
+        "claude-opus4-7",
         "databricks-claude-opus-4-7",
-        "eu.anthropic.claude-opus-4-7",
-        "jp.anthropic.claude-opus-4-7",
+        "anthropic-claude-opus-4.7",
         "au.anthropic.claude-opus-4-7",
-        "us.anthropic.claude-opus-4-7",
         "global.anthropic.claude-opus-4-7",
-        "claude-opus4-7"
+        "jp.anthropic.claude-opus-4-7",
+        "us.anthropic.claude-opus-4-7",
+        "eu.anthropic.claude-opus-4-7"
       ],
       "context_length": 1000000,
       "release_date": "2026-04-14",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -3991,21 +4038,28 @@
       "media_type": "text",
       "display_name": "Claude Opus 4.8",
       "aliases": [
-        "anthropic-claude-opus-4.8",
+        "claude-opus4-8",
         "databricks-claude-opus-4-8",
-        "jp.anthropic.claude-opus-4-8",
+        "anthropic-claude-opus-4.8",
         "us.anthropic.claude-opus-4-8",
-        "eu.anthropic.claude-opus-4-8",
         "global.anthropic.claude-opus-4-8",
-        "au.anthropic.claude-opus-4-8",
-        "claude-opus4-8"
+        "eu.anthropic.claude-opus-4-8",
+        "jp.anthropic.claude-opus-4-8",
+        "au.anthropic.claude-opus-4-8"
       ],
       "context_length": 1000000,
       "release_date": "2026-05-28",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -4069,20 +4123,27 @@
       "media_type": "text",
       "display_name": "Claude Opus 5",
       "aliases": [
-        "anthropic-claude-opus-5",
         "databricks-claude-opus-5",
-        "us.anthropic.claude-opus-5",
-        "au.anthropic.claude-opus-5",
+        "anthropic-claude-opus-5",
         "in.anthropic.claude-opus-5",
         "global.anthropic.claude-opus-5",
-        "eu.anthropic.claude-opus-5"
+        "us.anthropic.claude-opus-5",
+        "eu.anthropic.claude-opus-5",
+        "au.anthropic.claude-opus-5"
       ],
       "context_length": 1000000,
       "release_date": "2026-07-24",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -4146,20 +4207,27 @@
       "media_type": "text",
       "display_name": "Claude Opus 5.5",
       "aliases": [
-        "anthropic-claude-opus-5.5",
         "databricks-claude-opus-5-5",
-        "us.anthropic.claude-opus-5-5",
+        "anthropic-claude-opus-5.5",
+        "au.anthropic.claude-opus-5-5",
+        "jp.anthropic.claude-opus-5-5",
         "eu.anthropic.claude-opus-5-5",
         "global.anthropic.claude-opus-5-5",
-        "au.anthropic.claude-opus-5-5",
-        "jp.anthropic.claude-opus-5-5"
+        "us.anthropic.claude-opus-5-5"
       ],
       "context_length": 1000000,
       "release_date": "2026-09-22",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -4233,7 +4301,8 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 64000
+        "max_output_tokens": 64000,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "USD",
@@ -4298,19 +4367,25 @@
       "display_name": "Claude Sonnet 4.6",
       "aliases": [
         "databricks-claude-sonnet-4-6",
-        "au.anthropic.claude-sonnet-4-6",
-        "anthropic.claude-sonnet-4-6",
         "eu.anthropic.claude-sonnet-4-6",
         "us.anthropic.claude-sonnet-4-6",
+        "global.anthropic.claude-sonnet-4-6",
         "jp.anthropic.claude-sonnet-4-6",
-        "global.anthropic.claude-sonnet-4-6"
+        "au.anthropic.claude-sonnet-4-6",
+        "anthropic.claude-sonnet-4-6"
       ],
       "context_length": 1000000,
       "release_date": "2026-02-17",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -4375,19 +4450,26 @@
       "display_name": "Claude Sonnet 5",
       "aliases": [
         "databricks-claude-sonnet-5",
-        "eu.anthropic.claude-sonnet-5",
-        "global.anthropic.claude-sonnet-5",
         "in.anthropic.claude-sonnet-5",
-        "anthropic.claude-sonnet-5",
+        "au.anthropic.claude-sonnet-5",
         "us.anthropic.claude-sonnet-5",
-        "au.anthropic.claude-sonnet-5"
+        "anthropic.claude-sonnet-5",
+        "eu.anthropic.claude-sonnet-5",
+        "global.anthropic.claude-sonnet-5"
       ],
       "context_length": 1000000,
       "release_date": "2026-06-29",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -4451,21 +4533,28 @@
       "media_type": "text",
       "display_name": "Claude Sonnet 5.5",
       "aliases": [
-        "anthropic-claude-sonnet-5.5",
         "databricks-claude-sonnet-5-5",
-        "au.anthropic.claude-sonnet-5-5",
-        "eu.anthropic.claude-sonnet-5-5",
+        "anthropic-claude-sonnet-5.5",
         "global.anthropic.claude-sonnet-5-5",
-        "jp.anthropic.claude-sonnet-5-5",
         "us.anthropic.claude-sonnet-5-5",
-        "ca.anthropic.claude-sonnet-5-5"
+        "jp.anthropic.claude-sonnet-5-5",
+        "ca.anthropic.claude-sonnet-5-5",
+        "eu.anthropic.claude-sonnet-5-5",
+        "au.anthropic.claude-sonnet-5-5"
       ],
       "context_length": 1000000,
       "release_date": "2026-09-28",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -6599,9 +6688,9 @@
       "media_type": "text",
       "display_name": "DeepSeek-V4.1-Flash-1017",
       "aliases": [
+        "databricks-deepseek-v4-1-flash-1017",
         "umans-deepseek-v4.1-flash-1017",
-        "deepseekv4.1-flash-1017",
-        "databricks-deepseek-v4-1-flash-1017"
+        "deepseekv4.1-flash-1017"
       ],
       "context_length": 1048576,
       "release_date": "2026-12-14",
@@ -6730,7 +6819,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -6968,7 +7062,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7138,7 +7237,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7232,7 +7336,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7310,7 +7419,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7391,7 +7505,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7452,7 +7571,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7500,7 +7624,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7563,7 +7692,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7624,7 +7758,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7751,7 +7890,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7812,7 +7956,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7873,7 +8022,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -7934,7 +8089,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -8108,7 +8269,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 65536
+        "max_output_tokens": 65536,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -11386,11 +11553,11 @@
       "display_name": "Kimi K3",
       "aliases": [
         "morph-kimik3",
-        "fw-kimi-k3",
         "databricks-kimi-k3",
+        "fw-kimi-k3",
+        "global.moonshotai.kimi-k3",
         "us.moonshotai.kimi-k3",
-        "in.moonshotai.kimi-k3",
-        "global.moonshotai.kimi-k3"
+        "in.moonshotai.kimi-k3"
       ],
       "context_length": 1048576,
       "release_date": "2026-07-16",
@@ -11469,10 +11636,10 @@
       "media_type": "text",
       "display_name": "Kimi K3.1 Pro",
       "aliases": [
-        "fw-kimi-k3.1-pro",
-        "umans-kimi-k3.1-pro",
         "databricks-kimi-k3-1-pro",
-        "oathbreaker-kimi-k3.1-pro"
+        "umans-kimi-k3.1-pro",
+        "oathbreaker-kimi-k3.1-pro",
+        "fw-kimi-k3.1-pro"
       ],
       "context_length": 1048576,
       "release_date": "2026-10-23",
@@ -11508,7 +11675,8 @@
       "facts": {
         "image_input": false,
         "structured_output": false,
-        "max_output_tokens": 4096
+        "max_output_tokens": 4096,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "USD",
@@ -11559,7 +11727,8 @@
       "facts": {
         "image_input": false,
         "structured_output": false,
-        "max_output_tokens": 8192
+        "max_output_tokens": 8192,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "USD",
@@ -11610,7 +11779,8 @@
       "facts": {
         "image_input": true,
         "structured_output": false,
-        "max_output_tokens": 4096
+        "max_output_tokens": 4096,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "USD",
@@ -11663,7 +11833,8 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 32768
+        "max_output_tokens": 32768,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "USD",
@@ -11713,7 +11884,8 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 32768
+        "max_output_tokens": 32768,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "USD",
@@ -11764,7 +11936,8 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 32768
+        "max_output_tokens": 32768,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "USD",
@@ -11819,7 +11992,8 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 16384
+        "max_output_tokens": 16384,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "USD",
@@ -11870,7 +12044,8 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 4096
+        "max_output_tokens": 4096,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "USD",
@@ -11923,7 +12098,8 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 16384
+        "max_output_tokens": 16384,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "USD",
@@ -11974,7 +12150,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12025,7 +12206,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12076,7 +12262,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12127,7 +12318,10 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 272000
+        "max_output_tokens": 272000,
+        "reasoning_efforts": [
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12171,9 +12365,9 @@
       "media_type": "text",
       "display_name": "GPT-5.1",
       "aliases": [
-        "openai-gpt-5.1",
         "duo-chat-gpt-5-1",
-        "databricks-gpt-5-1"
+        "databricks-gpt-5-1",
+        "openai-gpt-5.1"
       ],
       "context_length": 400000,
       "release_date": "2025-11-13",
@@ -12182,7 +12376,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12226,9 +12425,9 @@
       "media_type": "text",
       "display_name": "GPT-5.2",
       "aliases": [
-        "openai-gpt-5.2",
         "duo-chat-gpt-5-2",
         "databricks-gpt-5-2",
+        "openai-gpt-5.2",
         "openai-gpt-52"
       ],
       "context_length": 400000,
@@ -12236,7 +12435,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12287,7 +12492,12 @@
       "facts": {
         "image_input": true,
         "structured_output": false,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12331,9 +12541,9 @@
       "media_type": "text",
       "display_name": "GPT-5.3-Codex",
       "aliases": [
-        "openai-gpt-5.3-codex",
         "duo-chat-gpt-5-3-codex",
         "databricks-gpt-5-3-codex",
+        "openai-gpt-5.3-codex",
         "openai-gpt-53-codex"
       ],
       "release_date": "2026-02-05",
@@ -12342,7 +12552,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12425,17 +12641,23 @@
       "media_type": "text",
       "display_name": "GPT-5.4",
       "aliases": [
-        "openai-gpt-5.4",
         "duo-chat-gpt-5-4",
         "databricks-gpt-5-4",
-        "us.openai.gpt-5.4",
-        "openai-gpt-54"
+        "openai-gpt-5.4",
+        "openai-gpt-54",
+        "us.openai.gpt-5.4"
       ],
       "release_date": "2026-03-05",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12590,16 +12812,22 @@
       "media_type": "text",
       "display_name": "GPT-5.4 Mini",
       "aliases": [
-        "openai-gpt-5.4-mini",
         "duo-chat-gpt-5-4-mini",
         "databricks-gpt-5-4-mini",
+        "openai-gpt-5.4-mini",
         "openai-gpt-54-mini"
       ],
       "release_date": "2026-03-17",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12700,9 +12928,9 @@
       "media_type": "text",
       "display_name": "GPT-5.4 Nano",
       "aliases": [
-        "openai-gpt-5.4-nano",
         "duo-chat-gpt-5-4-nano",
-        "databricks-gpt-5-4-nano"
+        "databricks-gpt-5-4-nano",
+        "openai-gpt-5.4-nano"
       ],
       "release_date": "2026-03-17",
       "shutdown_date": "2027-04-01",
@@ -12710,7 +12938,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12801,7 +13035,12 @@
       "facts": {
         "image_input": true,
         "structured_output": false,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -12875,18 +13114,24 @@
       "media_type": "text",
       "display_name": "GPT-5.5",
       "aliases": [
-        "openai-gpt-5.5",
-        "duo-chat-gpt-5-5",
         "xpersona-gpt-5.5",
+        "duo-chat-gpt-5-5",
         "databricks-gpt-5-5",
-        "us.openai.gpt-5.5",
-        "openai-gpt-55"
+        "openai-gpt-5.5",
+        "openai-gpt-55",
+        "us.openai.gpt-5.5"
       ],
       "release_date": "2026-04-23",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -13048,7 +13293,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -13165,7 +13415,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -13259,20 +13515,26 @@
       "media_type": "text",
       "display_name": "GPT-5.6 Luna",
       "aliases": [
-        "openai-gpt-5.6-luna",
         "duo-chat-gpt-5-6-luna",
         "databricks-gpt-5-6-luna",
+        "openai-gpt-5.6-luna",
+        "openai-gpt-56-luna",
         "us.openai.gpt-5.6-luna",
-        "global.openai.gpt-5.6-luna",
         "in.openai.gpt-5.6-luna",
-        "openai-gpt-56-luna"
+        "global.openai.gpt-5.6-luna"
       ],
       "context_length": 1050000,
       "release_date": "2026-07-09",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -13366,19 +13628,25 @@
       "media_type": "text",
       "display_name": "GPT-5.6 Sol",
       "aliases": [
-        "openai-gpt-5.6-sol",
         "duo-chat-gpt-5-6-sol",
         "databricks-gpt-5-6-sol",
-        "us.openai.gpt-5.6-sol",
+        "openai-gpt-5.6-sol",
+        "openai-gpt-56-sol",
         "global.openai.gpt-5.6-sol",
-        "openai-gpt-56-sol"
+        "us.openai.gpt-5.6-sol"
       ],
       "context_length": 1050000,
       "release_date": "2026-07-09",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -13472,20 +13740,26 @@
       "media_type": "text",
       "display_name": "GPT-5.6 Terra",
       "aliases": [
-        "openai-gpt-5.6-terra",
         "duo-chat-gpt-5-6-terra",
         "databricks-gpt-5-6-terra",
+        "openai-gpt-5.6-terra",
+        "openai-gpt-56-terra",
         "us.openai.gpt-5.6-terra",
-        "global.openai.gpt-5.6-terra",
         "in.openai.gpt-5.6-terra",
-        "openai-gpt-56-terra"
+        "global.openai.gpt-5.6-terra"
       ],
       "context_length": 1050000,
       "release_date": "2026-07-09",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -13579,9 +13853,9 @@
       "media_type": "text",
       "display_name": "GPT-6 Astra",
       "aliases": [
-        "openai-gpt-6-astra",
         "duo-chat-gpt-6-astra",
         "databricks-gpt-6-astra",
+        "openai-gpt-6-astra",
         "us.openai.gpt-6-astra",
         "global.openai.gpt-6-astra"
       ],
@@ -13590,7 +13864,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -13688,7 +13968,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -13762,18 +14048,24 @@
       "media_type": "text",
       "display_name": "GPT-6 Luna",
       "aliases": [
-        "openai-gpt-6-luna",
         "duo-chat-gpt-6-luna",
         "databricks-gpt-6-luna",
-        "us.openai.gpt-6-luna",
-        "global.openai.gpt-6-luna"
+        "openai-gpt-6-luna",
+        "global.openai.gpt-6-luna",
+        "us.openai.gpt-6-luna"
       ],
       "context_length": 1050000,
       "release_date": "2026-09-22",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -13871,7 +14163,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -13965,9 +14263,9 @@
       "media_type": "text",
       "display_name": "GPT-6 Sol",
       "aliases": [
-        "openai-gpt-6-sol",
         "duo-chat-gpt-6-sol",
         "databricks-gpt-6-sol",
+        "openai-gpt-6-sol",
         "us.openai.gpt-6-sol",
         "global.openai.gpt-6-sol"
       ],
@@ -13976,7 +14274,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -14070,19 +14374,25 @@
       "media_type": "text",
       "display_name": "GPT-6.1 Sol",
       "aliases": [
-        "openai-gpt-6-1-sol",
         "duo-chat-gpt-6-1-sol",
         "databricks-gpt-6-1-sol",
-        "global.openai.gpt-6.1-sol",
+        "openai-gpt-6-1-sol",
+        "openai-gpt-61-sol",
         "us.openai.gpt-6.1-sol",
-        "openai-gpt-61-sol"
+        "global.openai.gpt-6.1-sol"
       ],
       "context_length": 1050000,
       "release_date": "2026-09-29",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -14180,7 +14490,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -14254,18 +14570,24 @@
       "media_type": "text",
       "display_name": "GPT-6.1 Terra",
       "aliases": [
-        "openai-gpt-6.1-terra",
         "databricks-gpt-6-1-terra",
-        "us.openai.gpt-6.1-terra",
+        "openai-gpt-6.1-terra",
+        "openai-gpt-61-terra",
         "global.openai.gpt-6.1-terra",
-        "openai-gpt-61-terra"
+        "us.openai.gpt-6.1-terra"
       ],
       "context_length": 1050000,
       "release_date": "2026-10-26",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -14363,7 +14685,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -14457,18 +14785,24 @@
       "media_type": "text",
       "display_name": "GPT-6.2 Astra",
       "aliases": [
-        "openai-gpt-6.2-astra",
         "system.ai.gpt-6-2-astra",
-        "us.openai.gpt-6.2-astra",
+        "openai-gpt-6.2-astra",
+        "openai-gpt-62-astra",
         "global.openai.gpt-6.2-astra",
-        "openai-gpt-62-astra"
+        "us.openai.gpt-6.2-astra"
       ],
       "context_length": 1050000,
       "release_date": "2026-11-17",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -14566,7 +14900,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -14660,18 +15000,24 @@
       "media_type": "text",
       "display_name": "GPT-6.2 Sol",
       "aliases": [
-        "openai-gpt-6.2-sol",
         "system.ai.gpt-6-2-sol",
+        "openai-gpt-6.2-sol",
+        "openai-gpt-62-sol",
         "global.openai.gpt-6.2-sol",
-        "us.openai.gpt-6.2-sol",
-        "openai-gpt-62-sol"
+        "us.openai.gpt-6.2-sol"
       ],
       "context_length": 1050000,
       "release_date": "2026-11-17",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -14769,7 +15115,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -14863,18 +15215,24 @@
       "media_type": "text",
       "display_name": "GPT-6.3 Astra",
       "aliases": [
-        "openai-gpt-6.3-astra",
         "system.ai.gpt-6-3-astra",
-        "global.openai.gpt-6.3-astra",
+        "openai-gpt-6.3-astra",
+        "openai-gpt-63-astra",
         "us.openai.gpt-6.3-astra",
-        "openai-gpt-63-astra"
+        "global.openai.gpt-6.3-astra"
       ],
       "context_length": 1050000,
       "release_date": "2026-12-11",
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -14952,7 +15310,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -15695,7 +16059,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 100000
+        "max_output_tokens": 100000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -15746,7 +16115,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 100000
+        "max_output_tokens": 100000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -15797,7 +16171,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 100000
+        "max_output_tokens": 100000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -15848,7 +16227,12 @@
       "facts": {
         "image_input": false,
         "structured_output": true,
-        "max_output_tokens": 100000
+        "max_output_tokens": 100000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -15899,7 +16283,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 100000
+        "max_output_tokens": 100000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -15950,7 +16339,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 100000
+        "max_output_tokens": 100000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -18966,8 +19360,8 @@
       "aliases": [
         "xai.grok-4.7",
         "databricks-grok-4-7",
-        "global.xai.grok-4.7",
-        "us.xai.grok-4.7"
+        "us.xai.grok-4.7",
+        "global.xai.grok-4.7"
       ],
       "context_length": 500000,
       "release_date": "2026-09-21",
@@ -19903,8 +20297,8 @@
       "media_type": "text",
       "display_name": "GLM-4.7",
       "aliases": [
-        "zai.glm-4.7",
-        "zai-org-glm-4.7"
+        "zai-org-glm-4.7",
+        "zai.glm-4.7"
       ],
       "context_length": 202752,
       "release_date": "2025-12-22",
@@ -20487,15 +20881,15 @@
       "display_name": "GLM-5.3",
       "aliases": [
         "glm5.3",
+        "databricks-glm-5-3",
+        "umans-glm-5.3",
+        "oathbreaker-glm-5.3",
+        "z-ai-glm-5-3",
+        "open-glm-5-3",
         "zai-glm-5-3",
         "fw-glm-5.3",
-        "umans-glm-5.3",
-        "databricks-glm-5-3",
         "us.zai.glm-5.3",
-        "global.zai.glm-5.3",
-        "z-ai-glm-5-3",
-        "oathbreaker-glm-5.3",
-        "open-glm-5-3"
+        "global.zai.glm-5.3"
       ],
       "context_length": 1000000,
       "release_date": "2026-08-14",
@@ -20558,12 +20952,12 @@
       "aliases": [
         "morph-glm53flash",
         "glm5.3-flash",
-        "z-ai-glm-5-3-flash",
-        "zai-glm-5-3-flash",
-        "fw-glm-5.3-flash",
-        "umans-glm-5.3-flash",
         "databricks-glm-5-3-flash",
-        "oathbreaker-glm-5.3-flash"
+        "umans-glm-5.3-flash",
+        "z-ai-glm-5-3-flash",
+        "oathbreaker-glm-5.3-flash",
+        "zai-glm-5-3-flash",
+        "fw-glm-5.3-flash"
       ],
       "context_length": 1000000,
       "release_date": "2026-08-26",
@@ -20695,8 +21089,8 @@
       "media_type": "text",
       "display_name": "GLM-5.4",
       "aliases": [
-        "zai-glm-5-4",
         "databricks-glm-5-4",
+        "zai-glm-5-4",
         "us.zai.glm-5.4",
         "global.zai.glm-5.4"
       ],
@@ -21364,16 +21758,6 @@
           "endpoint": "ark-chat"
         },
         {
-          "api_model_name": "glm-5.3",
-          "entry": "zhipu/glm-5.3",
-          "endpoint": "ark-chat"
-        },
-        {
-          "api_model_name": "kimi-k3.1-pro",
-          "entry": "moonshot/kimi-k3.1-pro",
-          "endpoint": "ark-chat"
-        },
-        {
           "api_model_name": "glm-5.3-flash",
           "entry": "zhipu/glm-5.3-flash",
           "endpoint": "ark-chat"
@@ -21384,8 +21768,18 @@
           "endpoint": "ark-chat"
         },
         {
-          "api_model_name": "deepseek-v4.1-flash-1214",
-          "entry": "deepseek/deepseek-flash",
+          "api_model_name": "deepseek-v4-flash",
+          "entry": "deepseek/deepseek-v4-flash",
+          "endpoint": "ark-chat"
+        },
+        {
+          "api_model_name": "glm-5.3",
+          "entry": "zhipu/glm-5.3",
+          "endpoint": "ark-chat"
+        },
+        {
+          "api_model_name": "kimi-k3.1-pro",
+          "entry": "moonshot/kimi-k3.1-pro",
           "endpoint": "ark-chat"
         },
         {
@@ -21394,8 +21788,8 @@
           "endpoint": "ark-chat"
         },
         {
-          "api_model_name": "deepseek-v4-flash",
-          "entry": "deepseek/deepseek-v4-flash",
+          "api_model_name": "deepseek-v4.1-flash-1214",
+          "entry": "deepseek/deepseek-flash",
           "endpoint": "ark-chat"
         }
       ],
@@ -21508,8 +21902,8 @@
           "endpoint": "ark-chat"
         },
         {
-          "api_model_name": "kimi-k3.1-pro",
-          "entry": "moonshot/kimi-k3.1-pro",
+          "api_model_name": "deepseek-v4.1-flash-economy",
+          "entry": "deepseek/deepseek-v4.1-flash-economy",
           "endpoint": "ark-chat"
         },
         {
@@ -21518,13 +21912,13 @@
           "endpoint": "ark-chat"
         },
         {
-          "api_model_name": "deepseek-v4.1-flash-1214",
-          "entry": "deepseek/deepseek-flash",
+          "api_model_name": "kimi-k3.1-pro",
+          "entry": "moonshot/kimi-k3.1-pro",
           "endpoint": "ark-chat"
         },
         {
-          "api_model_name": "deepseek-v4.1-flash-economy",
-          "entry": "deepseek/deepseek-v4.1-flash-economy",
+          "api_model_name": "deepseek-v4.1-flash-1214",
+          "entry": "deepseek/deepseek-flash",
           "endpoint": "ark-chat"
         }
       ],
@@ -22144,26 +22538,8 @@
           "min_app_version": "0.38.1"
         },
         {
-          "api_model_name": "glm-5",
-          "entry": "zhipu/glm-5",
-          "endpoint": "dashscope-chat",
-          "min_app_version": "0.38.1"
-        },
-        {
-          "api_model_name": "glm-5.3",
-          "entry": "zhipu/glm-5.3",
-          "endpoint": "dashscope-chat",
-          "min_app_version": "0.38.1"
-        },
-        {
-          "api_model_name": "kimi-k3.1-pro",
-          "entry": "moonshot/kimi-k3.1-pro",
-          "endpoint": "dashscope-chat",
-          "min_app_version": "0.38.1"
-        },
-        {
-          "api_model_name": "glm-5.2",
-          "entry": "zhipu/glm-5.2",
+          "api_model_name": "glm-5.4",
+          "entry": "zhipu/glm-5.4",
           "endpoint": "dashscope-chat",
           "min_app_version": "0.38.1"
         },
@@ -22174,8 +22550,20 @@
           "min_app_version": "0.38.1"
         },
         {
-          "api_model_name": "kimi-k2.6",
-          "entry": "moonshot/kimi-k2.6",
+          "api_model_name": "glm-5",
+          "entry": "zhipu/glm-5",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "glm-5.1",
+          "entry": "zhipu/glm-5.1",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "glm-5.3",
+          "entry": "zhipu/glm-5.3",
           "endpoint": "dashscope-chat",
           "min_app_version": "0.38.1"
         },
@@ -22186,8 +22574,8 @@
           "min_app_version": "0.38.1"
         },
         {
-          "api_model_name": "glm-5.4",
-          "entry": "zhipu/glm-5.4",
+          "api_model_name": "kimi-k3.1-pro",
+          "entry": "moonshot/kimi-k3.1-pro",
           "endpoint": "dashscope-chat",
           "min_app_version": "0.38.1"
         },
@@ -22198,8 +22586,14 @@
           "min_app_version": "0.38.1"
         },
         {
-          "api_model_name": "glm-5.1",
-          "entry": "zhipu/glm-5.1",
+          "api_model_name": "kimi-k2.6",
+          "entry": "moonshot/kimi-k2.6",
+          "endpoint": "dashscope-chat",
+          "min_app_version": "0.38.1"
+        },
+        {
+          "api_model_name": "glm-5.2",
+          "entry": "zhipu/glm-5.2",
           "endpoint": "dashscope-chat",
           "min_app_version": "0.38.1"
         }
