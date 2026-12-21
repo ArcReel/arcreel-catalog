@@ -164,10 +164,36 @@ def test_explicit_human_reasoning_efforts_win_and_missing_ones_are_filled(levels
 
 
 @pytest.mark.parametrize("key", ["openai/typo", "openai/alias", "openai/image", "other/gpt-a"])
-def test_reasoning_efforts_require_an_exact_text_entry(key: str) -> None:
+def test_reasoning_efforts_warn_and_skip_only_keys_without_an_exact_text_entry(key: str) -> None:
     entries = [human("gpt-a", aliases=["alias"]), human("image", media_type="image")]
+    config = rules(reasoning_efforts={key: [], "openai/gpt-a": ["off", "high"]})
+
+    result = build_catalog([], config, entries, {}, today=TODAY)
+
+    assert result.warnings == [f"reasoning_efforts: {key} 没有对应的文本条目，跳过"]
+    assert by_name(result)["gpt-a"]["facts"]["reasoning_efforts"] == ["off", "high"]
+    assert "reasoning_efforts" not in by_name(result)["image"]["facts"]
+
+
+@pytest.mark.parametrize("efforts", [None, [], "gpt-a"])
+def test_reasoning_efforts_require_an_object(efforts: object) -> None:
+    with pytest.raises(ValueError, match="reasoning_efforts"):
+        build_catalog([], rules(reasoning_efforts=efforts), [], {}, today=TODAY)
+
+
+@pytest.mark.parametrize("key", [1, "", "gpt-a", "/gpt-a", "openai/", " /gpt-a", "openai/ ", "a/b/c"])
+def test_reasoning_efforts_require_maker_and_name(key: object) -> None:
+    with pytest.raises(ValueError, match="maker/name"):
+        build_catalog([], rules(reasoning_efforts={key: []}), [], {}, today=TODAY)
+
+
+@pytest.mark.parametrize("levels", [None, "high", {}, ["unknown"], [1], [[]], ["high", "low", "high"]])
+@pytest.mark.parametrize("name", ["gone", "explicit", "missing"])
+def test_invalid_reasoning_efforts_fail_even_if_unused(name: str, levels: object) -> None:
+    entries = [human("explicit", facts={"reasoning_efforts": []}), human("missing")]
+    key = f"openai/{name}"
     with pytest.raises(ValueError, match=key):
-        build_catalog([], rules(reasoning_efforts={key: []}), entries, {}, today=TODAY)
+        build_catalog([], rules(reasoning_efforts={key: levels}), entries, {}, today=TODAY)
 
 
 def test_retention_does_not_turn_a_valid_reasoning_effort_key_into_a_build_failure() -> None:

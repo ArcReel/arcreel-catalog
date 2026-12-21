@@ -144,6 +144,46 @@ def test_cli_builds_from_local_files(tmp_path: Path) -> None:
     ]
 
 
+def test_cli_warns_about_removed_model_and_still_publishes(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    args = cli_args(tmp_path)
+    (tmp_path / "data" / "reasoning_efforts.json").write_text(json.dumps({"openai/gone": ["high"]}))
+
+    assert main(args) == 0
+    assert "warning: reasoning_efforts: openai/gone" in capsys.readouterr().err
+    assert listed(tmp_path / "out") == ["gpt-b", "gpt-c"]
+
+
+def test_cli_signals_skip_withheld_models_until_release(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    gated = [{"api_model_name": "gpt-c", "entry": "openai/gpt-c", "min_app_version": "0.35.1"}]
+    cli_args(tmp_path, listing=gated)
+    upstream = str(tmp_path / "upstream.json")
+    release = tmp_path / "release.json"
+    litellm = tmp_path / "litellm.json"
+    litellm.write_text("{}")
+    args = [
+        "signals",
+        *("--basellm", upstream, "--models-dev", upstream, "--litellm", str(litellm)),
+        *("--data", str(tmp_path / "data"), "--app-release", str(release)),
+    ]
+
+    assert main(args) == 0
+    output = capsys.readouterr().out
+    assert "## missing-reasoning-effort（0）" in output
+    assert "## stale-reasoning-effort（0）" in output
+
+    release.write_text(json.dumps({"tag_name": "v0.35.1"}))
+    assert main(args) == 0
+    assert "- `openai/gpt-c`：openai" in capsys.readouterr().out
+
+    release.write_text("{}")
+    (tmp_path / "data" / "reasoning_efforts.json").write_text("{}")
+    assert main(args) == 0
+    captured = capsys.readouterr()
+    assert "跳过有最低应用版本的清单项" in captured.err
+    assert "- `openai/gpt-b`：openai" in captured.out
+    assert "openai/gpt-c" not in captured.out
+
+
 def test_cli_withholds_models_until_arcreel_releases_their_version(
     tmp_path: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:

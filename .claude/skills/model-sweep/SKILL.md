@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # 模型巡检
 
-你让目录跟上厂商：收录新模型，写入关停日期、后继和上线日期，修正价格，清理过期的人工数据。产出是一个数据 PR，同一时间只有一个，`Check catalog` 通过后合并。需要新代码才能调用的模型、需要人裁决的事项，在 ArcReel 仓库开 issue，PR 其余部分照常推进。
+你让目录跟上厂商：收录新模型，写入关停日期、后继和上线日期，核对推理强度和价格，清理过期的人工数据。产出是一个数据 PR，同一时间只有一个，`Check catalog` 通过后合并。需要新代码才能调用的模型、需要人裁决的事项，在 ArcReel 仓库开 issue，PR 其余部分照常推进。
 
 数据格式与构建规则以本仓库 README「构建」一节为准，开工前通读。条目字段以 ArcReel 仓库 `packages/arcreel-catalog-core` 的校验器为准。「ArcReel 仓库」指 `ArcReel/ArcReel`。
 
@@ -32,7 +32,7 @@ disable-model-invocation: true
 ## 2. 收集信号
 
 1. 运行 `uv run python -m catalog_build signals`。拿不到某个数据源时，把失败的地址记进运行记录，继续下一步。
-2. 逐个读 [references/sources.md](references/sources.md) 中的官方页面，与 `data/` 对照：新模型、已宣布的弃用与关停、迁移目标、价格变化、上线日期。页面打不开时，按 sources.md 开头的说明换一种取法，都失败再记进运行记录。页面地址变了，或找到更合适的官方页面时，在同一个 PR 里更新 sources.md，并在运行记录中说明。
+2. 逐个读 [references/sources.md](references/sources.md) 中的官方页面，与 `data/` 对照：新模型、已宣布的弃用与关停、迁移目标、推理强度档位与价格的变化、上线日期。页面打不开时，按 sources.md 开头的说明换一种取法，都失败再记进运行记录。页面地址变了，或找到更合适的官方页面时，在同一个 PR 里更新 sources.md，并在运行记录中说明。
 3. 读第 1 步第 5 项找到的 issue 中，与目录数据有关的待办。
 
 页面与信号多时，可以按供应商分给子 agent 核实，`data/` 由你统一修改。子 agent 逐项回报：对象、结论（改、不改或开 issue）、要写入的值、官方链接，以及支撑结论的原文摘录。
@@ -74,6 +74,11 @@ disable-model-invocation: true
 - 能力与价格字段取官方文档。校验器要求、官方却没给出的字段，不编造：这个模型先不收录，记进运行记录。
 - 需要新代码的模型，在 ArcReel 开 `needs-triage` issue：写明模型、厂商文档链接、与现有调用端点的差异和建议。已有同类 issue 时，有新信息才补一条评论。
 
+### 推理强度
+
+- 内置供应商清单里新增的现役文本模型，以及 `missing-reasoning-effort` 列出的模型，逐个查官方文档。按 `厂商/官方模型名` 把支持的档位（`low`、`medium`、`high`、`xhigh`、`max`）写进 `data/reasoning_efforts.json`。官方明确支持关闭推理时才列入 `off`。人工条目直接写 `facts.reasoning_efforts`。
+- 官方明确不支持调节时写 `[]`。官方没写明的，不填这个字段或键，记进运行记录，不从同系列模型推断。厂商调整档位时，同步更新 `data/reasoning_efforts.json` 或人工条目。
+
 ### 价格与上线日期
 
 - 价格取官方定价页，币种跟厂商主站一致（见 `data/upstream.json`）。官方页面与目录一致时不改。只写官方公开的计量项；官方没有公开的项（例如只写了「见控制台」），不写也不编造。
@@ -89,7 +94,8 @@ disable-model-invocation: true
 
 ### 到期清理
 
-- 过了保留期的人工条目，上游已不再包含它的名字时（信号 `expired-cleanup`）删除，引用它的人工清单项一并删除。
+- 过了保留期的人工条目，上游已不再包含它的名字时（信号 `expired-cleanup`）删除，引用它的人工清单项和 `data/reasoning_efforts.json` 里对应的键一并删除。
+- 逐个核对 `stale-reasoning-effort`。文本条目已不再发布，或人工条目已写明档位（含 `[]`）的，从 `data/reasoning_efforts.json` 删除对应的键。主名写错或已改名的，核实后改用当前主名。
 
 ### 需要人裁决的事项
 
@@ -106,7 +112,7 @@ disable-model-invocation: true
 ## 4. 验证
 
 1. `uv run python -m pytest -q`，再运行 `uv run python -m catalog_build build --check-only`（与 PR 上的 `Check catalog` 同口径），直到通过。`build` 拿不到上游时记下原因，以 PR 上的 `Check catalog` 为准。输出的 `withheld:` 与 `withheld default:` 是等 ArcReel 发版的正常状态，不换默认模型、不改最低应用版本。`build` 的警告不必逐条处理；其中指向数据缺口的（例如因币种不符按未定价发布的模型），可以补人工条目。补了以后这条警告仍可能出现，因为它只看上游；是否修好，以构建产物里的条目为准。
-2. 重跑 `signals`：本次处理过的信号应当消失，或者在运行记录里写明为何保留。
+2. 重跑 `signals`，复查 `missing-reasoning-effort` 和 `stale-reasoning-effort`。本次处理过的信号应当消失，或者在运行记录里写明为何保留。
 3. 核对改动范围：`git diff --stat origin/main` 只含 `data/`，以及本次更新的 `.claude/skills/model-sweep/references/sources.md`，不含 `catalog.json`、`manifest.json`。
 
 ## 5. 产出 PR

@@ -16,7 +16,7 @@ from datetime import date, timedelta
 
 from arcreel_catalog_core import normalize_model_name
 
-from .build import DATE_SUFFIX, RETENTION, build_catalog, is_text_model, merged_models, parse_date
+from .build import DATE_SUFFIX, RETENTION, build_catalog, is_text_model, merged_models, parse_date, withhold_unreleased
 
 # 信号类别 → 说明，按输出顺序排列
 KINDS = {
@@ -26,6 +26,8 @@ KINDS = {
     "unlisted-media": "LiteLLM 原厂渠道有、目录没有条目的媒体模型",
     "litellm-price": "LiteLLM 原厂渠道的单价不在条目同一计量项的各档单价之中",
     "missing-release-date": "人工条目没有上线日期",
+    "missing-reasoning-effort": "内置供应商清单里的现役文本模型没有推理强度档位，查官方文档核实",
+    "stale-reasoning-effort": "data/reasoning_efforts.json 中已失效或多余的键",
     "auto-successor": "后继指向自动条目：上游删掉它时，整份数据会被校验器拒收",
     "expired-cleanup": "过了保留期、上游也不再有同名模型的人工条目，可以从 data/ 删除",
 }
@@ -130,9 +132,16 @@ def collect_signals(
     litellm: Mapping,
     *,
     today: date,
+    released: str | None = None,
 ) -> list[Signal]:
-    """前四个参数与 ``build_catalog`` 的相同；``litellm`` 是 LiteLLM 的价格文件，``today`` 是 UTC 当天。"""
-    entries = build_catalog(upstreams, rules, human_entries, providers, today=today).catalog["entries"]
+    """前四个参数与 ``build_catalog`` 的相同；``litellm`` 是 LiteLLM 的价格文件，``today`` 是 UTC 当天。
+
+    按 ArcReel 最新发布版本排除暂缓的清单项。版本未知时只查没有版本限制的清单项。
+    """
+    catalog = build_catalog(upstreams, rules, human_entries, providers, today=today).catalog
+    if released is not None:
+        catalog, _ = withhold_unreleased(catalog, released)
+    entries = catalog["entries"]
     by_name: dict[tuple[str, str], dict] = {}
     for entry in entries:
         for name in _names(entry):
@@ -198,14 +207,42 @@ def collect_signals(
     for signal in _litellm_prices([entry for entry in entries if _ref(entry) in human_refs], litellm):
         add(signal.kind, signal.subject, signal.detail)
 
+    listed_by: dict[str, set[str]] = {}
+    for provider_id, listing in catalog["builtin_providers"].items():
+        for model in listing["models"]:
+            if released is None and model.get("min_app_version"):
+                continue
+            if model.get("media_type") in (None, "text"):
+                listed_by.setdefault(model["entry"], set()).add(provider_id)
+    text_refs = {_ref(entry) for entry in entries if entry["media_type"] == "text"}
+    explicit = {
+        _ref(entry)
+        for entry in human_entries
+        if entry["media_type"] == "text" and "reasoning_efforts" in entry.get("facts", {})
+    }
+    for key in rules.get("reasoning_efforts", {}):
+        if key not in text_refs:
+            add("stale-reasoning-effort", key, "发布的文本条目中没有这个主名")
+        elif key in explicit:
+            add("stale-reasoning-effort", key, "人工条目已写明 facts.reasoning_efforts")
+
     for entry in entries:
+        ref = _ref(entry)
+        if (
+            entry["media_type"] == "text"
+            and not entry.get("shutdown_date")
+            and not entry.get("discontinued")
+            and ref in listed_by
+            and "reasoning_efforts" not in entry.get("facts", {})
+        ):
+            add("missing-reasoning-effort", ref, "、".join(sorted(listed_by[ref])))
         shutdown = parse_date(entry.get("shutdown_date"))
         if shutdown is not None and today < shutdown <= today + SHUTDOWN_SOON:
-            add("shutdown-soon", _ref(entry), entry["shutdown_date"])
-        if _ref(entry) in human_refs and not entry.get("release_date") and not entry.get("discontinued"):
-            add("missing-release-date", _ref(entry), entry["media_type"])
+            add("shutdown-soon", ref, entry["shutdown_date"])
+        if ref in human_refs and not entry.get("release_date") and not entry.get("discontinued"):
+            add("missing-release-date", ref, entry["media_type"])
         if entry.get("successor") and entry["successor"] not in human_refs:
-            add("auto-successor", _ref(entry), f"后继 `{entry['successor']}`")
+            add("auto-successor", ref, f"后继 `{entry['successor']}`")
 
     # 上游仍有同名模型时，人工条目要留在 data/ 里，构建靠它拦住上游、不重新生成条目
     upstream_names = {

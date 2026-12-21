@@ -156,32 +156,37 @@ def main(argv: Sequence[str] | None = None) -> int:
     build.add_argument("--data", type=Path, default=ROOT / "data", help="人工维护的数据目录")
     build.add_argument("--out", type=Path, default=ROOT, help="写出目录")
     build.add_argument("--check-only", action="store_true", help="只构建与校验，不写文件")
-    build.add_argument(
-        "--app-release", default=APP_RELEASE_URL, help="ArcReel latest release 的 GitHub REST 地址或本地 JSON"
-    )
     signals = commands.add_parser("signals", help="列出模型巡检的信号：第三方数据与目录不一致、目录数据的缺口")
     signals.add_argument("--basellm", default=BASELLM_URL, help="basellm all.json 的地址或本地路径")
     signals.add_argument("--models-dev", default=MODELS_DEV_URL, help="models.dev api.json 的地址或本地路径")
     signals.add_argument("--litellm", default=LITELLM_URL, help="LiteLLM 价格文件的地址或本地路径")
     signals.add_argument("--data", type=Path, default=ROOT / "data", help="人工维护的数据目录")
+    for command in (build, signals):
+        command.add_argument(
+            "--app-release", default=APP_RELEASE_URL, help="ArcReel latest release 的 GitHub REST 地址或本地 JSON"
+        )
     args = parser.parse_args(argv)
 
     rules, entries, providers = load_human_data(args.data)
     now = datetime.now(UTC)
-    if args.command == "signals":
-        upstreams = [read_json(args.basellm), read_json(args.models_dev)]
-        found = collect_signals(upstreams, rules, entries, providers, read_json(args.litellm), today=now.date())
-        print(render_signals(found), end="")
-        return 0
-
     # 读不到最新发布版本时不构建：暂缓的模型不能放出，上一次的发布数据原样保留
     try:
         released = latest_app_release(args.app_release)
     except PublishError as exc:
-        print(exc, file=sys.stderr)
-        return 1
-    print(f"ArcReel latest release: {released}")
+        if args.command == "build":
+            print(exc, file=sys.stderr)
+            return 1
+        print(f"warning: {exc}，巡检推理强度时跳过有最低应用版本的清单项", file=sys.stderr)
+        released = None
     upstreams = [read_json(args.basellm), read_json(args.models_dev)]
+    if args.command == "signals":
+        found = collect_signals(
+            upstreams, rules, entries, providers, read_json(args.litellm), today=now.date(), released=released
+        )
+        print(render_signals(found), end="")
+        return 0
+
+    print(f"ArcReel latest release: {released}")
     previous_path = args.out / CATALOG_FILENAME
     previous = json.loads(previous_path.read_bytes()) if previous_path.exists() else None
     try:
