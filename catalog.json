@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-22T01:27:42Z",
+  "dataset_version": "2026-12-22T01:35:44Z",
   "entries": [
     {
       "maker": "agnes",
@@ -4295,7 +4295,14 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -4690,7 +4697,14 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 128000
+        "max_output_tokens": 128000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -4758,7 +4772,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 262144
+        "max_output_tokens": 262144,
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "high",
+          "max"
+        ]
       }
     },
     {
@@ -5062,7 +5082,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 262144
+        "max_output_tokens": 262144,
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "CNY",
@@ -5110,7 +5136,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 262144
+        "max_output_tokens": 262144,
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "CNY",
@@ -5158,7 +5190,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 262144
+        "max_output_tokens": 262144,
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "high",
+          "max"
+        ]
       }
     },
     {
@@ -5267,6 +5305,12 @@
       "context_length": 262144,
       "release_date": "2026-02-14",
       "facts": {
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "medium",
+          "high"
+        ],
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 131072
@@ -5365,6 +5409,12 @@
       ],
       "release_date": "2026-02-14",
       "facts": {
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "medium",
+          "high"
+        ],
         "image_input": true,
         "max_output_tokens": 131072
       },
@@ -5561,6 +5611,12 @@
       ],
       "context_length": 1048576,
       "facts": {
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "medium",
+          "high"
+        ],
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 262144
@@ -5612,6 +5668,12 @@
       "context_length": 1048576,
       "release_date": "2026-09-15",
       "facts": {
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "medium",
+          "high"
+        ],
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 262144
@@ -5674,7 +5736,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 32768
+        "max_output_tokens": 32768,
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "CNY",
@@ -5750,6 +5818,12 @@
       "context_length": 1048576,
       "release_date": "2026-06-23",
       "facts": {
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "high",
+          "max"
+        ],
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 262144
@@ -6684,6 +6758,12 @@
       "context_length": 1048576,
       "release_date": "2026-09-10",
       "facts": {
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "high",
+          "max"
+        ],
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 393216
@@ -6732,6 +6812,12 @@
       "release_date": "2026-04-24",
       "successor": "deepseek/deepseek-flash",
       "facts": {
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "high",
+          "max"
+        ],
         "max_output_tokens": 393216
       },
       "price": {
@@ -6780,6 +6866,12 @@
       ],
       "release_date": "2026-04-24",
       "facts": {
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "high",
+          "max"
+        ],
         "max_output_tokens": 393216
       },
       "price": {
@@ -6833,7 +6925,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 393216
+        "max_output_tokens": 393216,
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "high",
+          "max"
+        ]
       }
     },
     {
@@ -6843,6 +6941,12 @@
       "display_name": "DeepSeek V4.1 Flash Economy",
       "context_length": 1048576,
       "facts": {
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "high",
+          "max"
+        ],
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 393216
@@ -11274,6 +11378,13 @@
       "context_length": 1000000,
       "release_date": "2026-10-19",
       "facts": {
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
         "image_input": true,
         "structured_output": false,
         "max_output_tokens": 524288
@@ -11322,6 +11433,13 @@
       "context_length": 1000000,
       "release_date": "2026-12-03",
       "facts": {
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
         "image_input": true,
         "structured_output": false
       },
@@ -11537,6 +11655,7 @@
       "display_name": "Kimi K2.6",
       "release_date": "2026-04-20",
       "facts": {
+        "reasoning_efforts": [],
         "max_output_tokens": 32768
       },
       "price": {
@@ -11585,7 +11704,8 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 262144
+        "max_output_tokens": 262144,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "CNY",
@@ -11633,7 +11753,8 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 262144
+        "max_output_tokens": 262144,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "CNY",
@@ -11678,6 +11799,11 @@
       "display_name": "Kimi K2.8 Preview",
       "context_length": 1048576,
       "facts": {
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ],
         "max_output_tokens": 1048576
       },
       "release_date": "2026-09-11"
@@ -11700,7 +11826,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 1048576
+        "max_output_tokens": 1048576,
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "price": {
         "currency": "CNY",
@@ -11780,6 +11911,11 @@
       "context_length": 1048576,
       "release_date": "2026-10-23",
       "facts": {
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ],
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 1048576
@@ -11795,7 +11931,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 1048576
+        "max_output_tokens": 1048576,
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ]
       }
     },
     {
@@ -19256,6 +19397,11 @@
       ],
       "release_date": "2026-04-17",
       "facts": {
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "medium"
+        ],
         "image_input": true,
         "structured_output": true,
         "max_output_tokens": 131072
@@ -19336,7 +19482,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 500000
+        "max_output_tokens": 500000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -19420,7 +19571,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 500000
+        "max_output_tokens": 500000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -19504,7 +19661,13 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 500000
+        "max_output_tokens": 500000,
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
       },
       "price": {
         "currency": "USD",
@@ -20542,7 +20705,8 @@
       "facts": {
         "image_input": false,
         "structured_output": false,
-        "max_output_tokens": 131072
+        "max_output_tokens": 131072,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "CNY",
@@ -20600,7 +20764,8 @@
       "facts": {
         "image_input": false,
         "structured_output": false,
-        "max_output_tokens": 131072
+        "max_output_tokens": 131072,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "CNY",
@@ -20661,7 +20826,8 @@
       "facts": {
         "image_input": false,
         "structured_output": false,
-        "max_output_tokens": 131072
+        "max_output_tokens": 131072,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "CNY",
@@ -20859,7 +21025,8 @@
       "facts": {
         "image_input": false,
         "structured_output": true,
-        "max_output_tokens": 131072
+        "max_output_tokens": 131072,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "CNY",
@@ -20962,7 +21129,12 @@
       "facts": {
         "image_input": false,
         "structured_output": true,
-        "max_output_tokens": 131072
+        "max_output_tokens": 131072,
+        "reasoning_efforts": [
+          "off",
+          "high",
+          "max"
+        ]
       },
       "price": {
         "currency": "CNY",
@@ -21032,7 +21204,12 @@
       "facts": {
         "image_input": false,
         "structured_output": true,
-        "max_output_tokens": 131072
+        "max_output_tokens": 131072,
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "price": {
         "currency": "CNY",
@@ -21100,7 +21277,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 131072
+        "max_output_tokens": 131072,
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "price": {
         "currency": "CNY",
@@ -21158,7 +21340,12 @@
       "facts": {
         "image_input": true,
         "structured_output": true,
-        "max_output_tokens": 131072
+        "max_output_tokens": 131072,
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "price": {
         "currency": "CNY",
@@ -21233,6 +21420,11 @@
       "context_length": 1048576,
       "release_date": "2026-11-23",
       "facts": {
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ],
         "image_input": true,
         "max_output_tokens": 131072
       }
@@ -21250,7 +21442,8 @@
       "facts": {
         "image_input": true,
         "structured_output": false,
-        "max_output_tokens": 131072
+        "max_output_tokens": 131072,
+        "reasoning_efforts": []
       },
       "price": {
         "currency": "CNY",
