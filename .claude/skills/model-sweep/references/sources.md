@@ -107,3 +107,13 @@
 - 智谱：<https://docs.bigmodel.cn/cn/guide/start/model-overview>（没有独立的下线公告页，弃用信息写在各模型页）
 - 智谱 Coding Plan：https://docs.bigmodel.cn/cn/coding-plan/overview.md
 - 小米 MiMo 模型发布、按量价格与 Token Plan：https://mimo.mi.com/docs/en-US/updates/model.md 、https://mimo.mi.com/docs/en-US/price/pay-as-you-go.md 、https://mimo.mi.com/docs/en-US/price/token-plan.md
+
+## 推理强度
+
+- 方舟（含档位映射）：https://ark.volcengine.com/region:cn-beijing/docs/deep-thinking.md
+- DeepSeek：https://api-docs.deepseek.com/guides/thinking_mode
+- 百炼：https://help.aliyun.com/zh/model-studio/deep-thinking
+- 智谱：https://docs.bigmodel.cn/cn/guide/capabilities/thinking
+- Kimi：https://platform.kimi.com/docs/api/models-overview.md
+- Grok：https://docs.grok.com/developers/model-capabilities/text/reasoning
+- Claude：https://platform.claude.com/docs/en/build-with-claude/effort

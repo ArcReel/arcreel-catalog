@@ -7,6 +7,7 @@
     "release_date": "2026-04-24",
     "successor": "deepseek/deepseek-flash",
     "facts": {
+      "reasoning_efforts": ["off", "low", "high", "max"],
       "max_output_tokens": 393216
     },
     "price": {
@@ -58,6 +59,7 @@
     "context_length": 1048576,
     "release_date": "2026-09-10",
     "facts": {
+      "reasoning_efforts": ["off", "low", "high", "max"],
       "image_input": true,
       "structured_output": true,
       "max_output_tokens": 393216
@@ -105,6 +107,7 @@
     "display_name": "DeepSeek V4 Pro",
     "release_date": "2026-04-24",
     "facts": {
+      "reasoning_efforts": ["off", "low", "high", "max"],
       "max_output_tokens": 393216
     },
     "price": {
@@ -166,6 +169,7 @@
     "display_name": "DeepSeek V4.1 Flash Economy",
     "context_length": 1048576,
     "facts": {
+      "reasoning_efforts": ["off", "low", "high", "max"],
       "image_input": true,
       "structured_output": true,
       "max_output_tokens": 393216

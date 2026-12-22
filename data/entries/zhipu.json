@@ -66,6 +66,7 @@
     "display_name": "GLM-5.4",
     "context_length": 1048576,
     "facts": {
+      "reasoning_efforts": ["low", "high", "max"],
       "image_input": true,
       "max_output_tokens": 131072
     }

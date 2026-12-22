@@ -7,6 +7,7 @@
     "context_length": 1000000,
     "release_date": "2026-12-03",
     "facts": {
+      "reasoning_efforts": ["low", "medium", "high", "xhigh", "max"],
       "image_input": true,
       "structured_output": false
     },
@@ -232,6 +233,7 @@
     "context_length": 1000000,
     "release_date": "2026-10-19",
     "facts": {
+      "reasoning_efforts": ["low", "medium", "high", "xhigh", "max"],
       "image_input": true,
       "structured_output": false,
       "max_output_tokens": 524288

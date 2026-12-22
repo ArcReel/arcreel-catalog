@@ -5,6 +5,7 @@
     "media_type": "text",
     "display_name": "Grok 4.3",
     "facts": {
+      "reasoning_efforts": ["off", "low", "medium"],
       "image_input": true,
       "structured_output": true,
       "max_output_tokens": 131072

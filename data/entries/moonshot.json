@@ -5,6 +5,7 @@
     "media_type": "text",
     "display_name": "Kimi K2.6",
     "facts": {
+      "reasoning_efforts": [],
       "max_output_tokens": 32768
     },
     "price": {
@@ -50,6 +51,7 @@
     "display_name": "Kimi K2.8 Preview",
     "context_length": 1048576,
     "facts": {
+      "reasoning_efforts": ["low", "high", "max"],
       "max_output_tokens": 1048576
     },
     "release_date": "2026-09-11"
@@ -79,6 +81,7 @@
     "context_length": 1048576,
     "release_date": "2026-10-23",
     "facts": {
+      "reasoning_efforts": ["low", "high", "max"],
       "image_input": true,
       "structured_output": true,
       "max_output_tokens": 1048576
