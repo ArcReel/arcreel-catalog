@@ -1,18 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
 [project]
-name = "arcreel-catalog-build"
-version = "0.0.0"
-description = "Build pipeline for the ArcReel model catalog data"
+name = "arcreel-catalog-data"
+version = "0.1.0"
+description = "Bundled official model catalog data for ArcReel"
 requires-python = ">=3.14"
-# 校验器只有一份：始终取 ArcReel main 上的 arcreel-catalog-core（不提交 uv.lock，CI 每次重新解析）
-dependencies = [
-    "arcreel-catalog-core @ git+https://github.com/ArcReel/ArcReel@main#subdirectory=packages/arcreel-catalog-core",
-]
+# 纯数据包零运行时依赖，避免与 ArcReel 产生循环依赖；构建与校验依赖放在 dev 组
+dependencies = []
 
 [dependency-groups]
-dev = ["pytest>=9.0.2"]
+dev = [
+    # 校验器只有一份：始终取 ArcReel main 上的 arcreel-catalog-core（不提交 uv.lock，CI 每次重新解析）
+    "arcreel-catalog-core @ git+https://github.com/ArcReel/ArcReel@main#subdirectory=packages/arcreel-catalog-core",
+    "pytest>=9.0.2",
+]
 
-[tool.uv]
-package = false
+[tool.hatch.build.targets.wheel]
+only-include = ["arcreel_catalog_data"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"manifest.json" = "arcreel_catalog_data/manifest.json"
+"catalog.json" = "arcreel_catalog_data/catalog.json"
+
+[tool.hatch.build.targets.sdist]
+only-include = ["arcreel_catalog_data", "manifest.json", "catalog.json", "pyproject.toml", "LICENSE"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -28,4 +41,4 @@ select = ["E", "F", "I", "UP", "B", "C4", "PIE", "PT", "RET", "PERF", "RUF", "SI
 ignore = ["E501", "RUF001", "RUF002", "RUF003"]
 
 [tool.ruff.lint.isort]
-known-first-party = ["catalog_build"]
+known-first-party = ["arcreel_catalog_data", "catalog_build"]
