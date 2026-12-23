@@ -9,6 +9,8 @@
 
 数据由定时构建生成：文本模型取自公开的第三方数据源，再叠加人工维护的数据，人工数据优先。构建结果通过 ArcReel 的目录数据校验器（`arcreel-catalog-core`）后，由 bot 直接提交到 `main`。两个发布文件不要手改，修改 `data/` 即可。
 
+本仓库同时打包为零运行时依赖的 Python 数据包 `arcreel-catalog-data`（构建 wheel 时直接打包仓根的 `manifest.json` 与 `catalog.json`），供 ArcReel 通过 `uv.lock` 钉死出厂快照。
+
 格式定义与校验规则见 ArcReel 仓库的 [`packages/arcreel-catalog-core`](https://github.com/ArcReel/ArcReel/tree/main/packages/arcreel-catalog-core)。
 
 ## 构建
