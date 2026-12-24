@@ -729,6 +729,9 @@
     "name": "qwen-image-2.0-pro",
     "media_type": "image",
     "display_name": "Qwen Image 2.0 Pro",
+    "aliases": [
+      "qwen-image-2.0-pro-2026-06-22"
+    ],
     "facts": {
       "text_to_image": true,
       "image_to_image": true,
