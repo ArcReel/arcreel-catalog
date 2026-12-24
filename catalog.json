@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-24T01:28:09Z",
+  "dataset_version": "2026-12-24T01:35:44Z",
   "entries": [
     {
       "maker": "agnes",
@@ -12065,6 +12065,17 @@
       }
     },
     {
+      "maker": "moonshot",
+      "name": "kimi-k3.2-flash",
+      "media_type": "text",
+      "display_name": "Kimi K3.2 Flash",
+      "context_length": 1048576,
+      "release_date": "2026-12-21",
+      "facts": {
+        "image_input": true
+      }
+    },
+    {
       "maker": "openai",
       "name": "gpt-3.5-turbo",
       "media_type": "text",
@@ -22021,6 +22032,36 @@
     "ark-agent-plan": {
       "models": [
         {
+          "api_model_name": "doubao-seed-2.2-turbo",
+          "entry": "bytedance/doubao-seed-2-2-turbo-261215",
+          "agent_protocols": [
+            "anthropic",
+            "openai_chat"
+          ],
+          "default_agent_protocol": "anthropic",
+          "endpoint": "ark-chat"
+        },
+        {
+          "api_model_name": "coze-2.2-turbo",
+          "entry": "bytedance/coze-2-2-turbo-261215",
+          "agent_protocols": [
+            "anthropic",
+            "openai_chat"
+          ],
+          "default_agent_protocol": "anthropic",
+          "endpoint": "ark-chat"
+        },
+        {
+          "api_model_name": "kimi-k3.2-flash",
+          "entry": "moonshot/kimi-k3.2-flash",
+          "agent_protocols": [
+            "anthropic",
+            "openai_chat"
+          ],
+          "default_agent_protocol": "anthropic",
+          "endpoint": "ark-chat"
+        },
+        {
           "api_model_name": "doubao-seed-2.0-mini",
           "entry": "bytedance/doubao-seed-2.0-mini",
           "endpoint": "ark-chat"
@@ -22162,6 +22203,36 @@
     },
     "ark-coding-plan": {
       "models": [
+        {
+          "api_model_name": "doubao-seed-2.2-turbo",
+          "entry": "bytedance/doubao-seed-2-2-turbo-261215",
+          "agent_protocols": [
+            "anthropic",
+            "openai_chat"
+          ],
+          "default_agent_protocol": "anthropic",
+          "endpoint": "ark-chat"
+        },
+        {
+          "api_model_name": "coze-2.2-turbo",
+          "entry": "bytedance/coze-2-2-turbo-261215",
+          "agent_protocols": [
+            "anthropic",
+            "openai_chat"
+          ],
+          "default_agent_protocol": "anthropic",
+          "endpoint": "ark-chat"
+        },
+        {
+          "api_model_name": "kimi-k3.2-flash",
+          "entry": "moonshot/kimi-k3.2-flash",
+          "agent_protocols": [
+            "anthropic",
+            "openai_chat"
+          ],
+          "default_agent_protocol": "anthropic",
+          "endpoint": "ark-chat"
+        },
         {
           "api_model_name": "doubao-seed-evolving",
           "entry": "bytedance/doubao-seed-evolving",
@@ -23557,6 +23628,17 @@
     },
     "kimi-code": {
       "models": [
+        {
+          "api_model_name": "k3.2-flash",
+          "entry": "moonshot/kimi-k3.2-flash",
+          "agent_protocols": [
+            "anthropic",
+            "openai_responses",
+            "openai_chat"
+          ],
+          "default_agent_protocol": "anthropic",
+          "endpoint": "anthropic-messages"
+        },
         {
           "api_model_name": "kimi-for-coding",
           "entry": "moonshot/kimi-k2.8-preview",
