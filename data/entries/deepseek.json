@@ -54,7 +54,8 @@
     "aliases": [
       "deepseek-v4.1-flash",
       "deepseek-v4.1-flash-1214",
-      "deepseek-v4-1-flash-261214"
+      "deepseek-v4-1-flash-261214",
+      "deepseek-v4-1-flash-261017"
     ],
     "context_length": 1048576,
     "release_date": "2026-09-10",
