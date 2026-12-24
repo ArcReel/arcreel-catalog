@@ -288,6 +288,33 @@
     ],
     "models": [
       {
+        "api_model_name": "doubao-seed-2.2-turbo",
+        "entry": "bytedance/doubao-seed-2-2-turbo-261215",
+        "agent_protocols": [
+          "anthropic",
+          "openai_chat"
+        ],
+        "default_agent_protocol": "anthropic"
+      },
+      {
+        "api_model_name": "coze-2.2-turbo",
+        "entry": "bytedance/coze-2-2-turbo-261215",
+        "agent_protocols": [
+          "anthropic",
+          "openai_chat"
+        ],
+        "default_agent_protocol": "anthropic"
+      },
+      {
+        "api_model_name": "kimi-k3.2-flash",
+        "entry": "moonshot/kimi-k3.2-flash",
+        "agent_protocols": [
+          "anthropic",
+          "openai_chat"
+        ],
+        "default_agent_protocol": "anthropic"
+      },
+      {
         "api_model_name": "doubao-seed-2.0-mini",
         "entry": "bytedance/doubao-seed-2.0-mini"
       },
@@ -376,6 +403,33 @@
       "^kimi-k3$"
     ],
     "models": [
+      {
+        "api_model_name": "doubao-seed-2.2-turbo",
+        "entry": "bytedance/doubao-seed-2-2-turbo-261215",
+        "agent_protocols": [
+          "anthropic",
+          "openai_chat"
+        ],
+        "default_agent_protocol": "anthropic"
+      },
+      {
+        "api_model_name": "coze-2.2-turbo",
+        "entry": "bytedance/coze-2-2-turbo-261215",
+        "agent_protocols": [
+          "anthropic",
+          "openai_chat"
+        ],
+        "default_agent_protocol": "anthropic"
+      },
+      {
+        "api_model_name": "kimi-k3.2-flash",
+        "entry": "moonshot/kimi-k3.2-flash",
+        "agent_protocols": [
+          "anthropic",
+          "openai_chat"
+        ],
+        "default_agent_protocol": "anthropic"
+      },
       {
         "api_model_name": "doubao-seed-evolving",
         "entry": "bytedance/doubao-seed-evolving",
@@ -1290,6 +1344,16 @@
   },
   "kimi-code": {
     "models": [
+      {
+        "api_model_name": "k3.2-flash",
+        "entry": "moonshot/kimi-k3.2-flash",
+        "agent_protocols": [
+          "anthropic",
+          "openai_responses",
+          "openai_chat"
+        ],
+        "default_agent_protocol": "anthropic"
+      },
       {
         "api_model_name": "kimi-for-coding",
         "entry": "moonshot/kimi-k2.8-preview",
