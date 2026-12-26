@@ -109,7 +109,7 @@ disable-model-invocation: true
 - 出错后难以回退。
 - 改掉已有的默认模型或新增默认模型（退役替换除外），见「默认模型与清单」。
 
-在 ArcReel 发现的其他缺陷（例如内置调用端点推荐的模型已下线），按 ArcReel 仓库 `.agents/skills/escalation/SKILL.md`「范围外的真缺陷」处理。
+在 ArcReel 发现的其他代码缺陷（例如内置调用端点引用的推荐模型已下线），查重后直接在 ArcReel 开带 `bug` 与 `ready-for-agent` 标签的 issue，写明代码位置、官方下线依据与预期修复行为。
 
 ## 4. 验证
 
