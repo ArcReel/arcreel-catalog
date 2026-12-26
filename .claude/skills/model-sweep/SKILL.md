@@ -27,7 +27,7 @@ disable-model-invocation: true
 4. 读上一个已合并巡检 PR 的正文与评论。筛选条件与第 1 项一致，再要求 `merged_at` 不为空，取最新的那个：`gh api 'repos/ArcReel/arcreel-catalog/pulls?state=closed&per_page=30' --jq '[.[] | select(.head.ref | startswith("model-sweep/")) | select(.head.repo.full_name == "ArcReel/arcreel-catalog") | select(.merged_at != null)] | max_by(.merged_at) | .number'`。
    - 可信作者写的最新一份「待办」是本次的输入；接手时，接手 PR 里的「待办」同样是输入。日子已到的，本次处理；处理后仍未了结的，更新日期和理由后写回「待办」。没到的，原样抄进本次运行记录的「待办」。
    - 那次以及接手 PR 的运行记录里裁定「不改」的项，官方页面仍按第 2 步每次都读，用来判断有没有变化；信号与官方页面都没有变化的，沿用上次的结论，不必再深挖核实。
-5. 查已有 issue，避免重复开：ArcReel 中 open 的 `needs-triage` issue，以及标题或正文提到 `arcreel-catalog` 的 open issue；本仓库的 open issue。open 或已关闭的 issue 里，可信作者给出的裁决都按裁决处理。
+5. 查已有 issue，避免重复开：ArcReel 中 open 的 `needs-triage`、`ready-for-agent`、`ready-for-human`、`parked` issue，以及标题或正文提到 `arcreel-catalog` 的 open issue；本仓库的 open issue。open 或已关闭的 issue 里，可信作者给出的裁决都按裁决处理。
 
 ## 2. 收集信号
 
@@ -72,7 +72,9 @@ disable-model-invocation: true
 - 能原样调用的标准：该供应商这一媒体类型下已有某个内置调用端点，请求路径、参数形态、响应形态都与它一致。可选端点与默认端点见 ArcReel 仓库 `packages/arcreel-catalog-core/src/arcreel_catalog_core/endpoints.py`。模型接受的输入与数值（参考图上限、首尾帧等）写在条目上。
 - 内置供应商渠道对这类模型有调用限制（例如有未决 issue 记录的限制）时，不加进它的清单。
 - 能力与价格字段取官方文档。校验器要求、官方却没给出的字段，不编造：这个模型先不收录，记进运行记录。
-- 需要新代码的模型，在 ArcReel 开 `needs-triage` issue：写明模型、厂商文档链接、与现有调用端点的差异和建议。已有同类 issue 时，有新信息才补一条评论。
+- 需要新代码的模型，按改动边界在 ArcReel 开 issue（已有同类 issue 时，有新信息才补一条评论）：
+  - **既有模态与架构内的常规适配 → 开 `enhancement` + `ready-for-agent`**：属于 ArcReel 已有媒体类型与现有供应商后端、内置调用端点架构内的增量扩展（如新增分辨率、画幅或时长规格，已有供应商新增文生、图生、首尾帧或参考生视频模式，补齐新接口版本路径、请求参数或响应字段映射，明确计价维度的扩展），且官方文档对请求参数、响应形态与计价写明无歧义、无破坏性兼容风险时，直接打 `ready-for-agent`。正文写明可供编码 Agent 直接实施的规格：官方模型与定价文档链接、与现有 `lib/backends/` 或 `lib/custom_provider/builtin_endpoints/` 的具体差异、需同步的目录与端点校验规则及验收条件。
+  - **全新模态、跨工作流交互、存在兼容风险或存在歧义 → 开 `enhancement` + `needs-triage`**：引入 ArcReel 现有工作流尚未定义的新模态或交互流程（如实时双向语音会话、样片转正片两段式计费交付、无法映射到现有任务与资产模型的能力），改动可能影响既有模型或调用端点的向后兼容，或官方文档缺失关键参数、存在冲突时，打 `needs-triage` 写明事实、差异与建议交维护者裁决。
 
 ### 推理强度
 
@@ -107,7 +109,7 @@ disable-model-invocation: true
 - 出错后难以回退。
 - 改掉已有的默认模型或新增默认模型（退役替换除外），见「默认模型与清单」。
 
-在 ArcReel 发现的其他缺陷（例如内置调用端点推荐的模型已下线），按 ArcReel 仓库 `.agents/skills/escalation/SKILL.md`「范围外的真缺陷」处理。
+在 ArcReel 发现的其他代码缺陷（例如内置调用端点引用的推荐模型已下线，或字段映射与官方文档不符），查重后直接在 ArcReel 开带 `bug` 与 `ready-for-agent` 标签的 issue，写明代码位置、相关官方依据与预期修复行为。
 
 ## 4. 验证
 
