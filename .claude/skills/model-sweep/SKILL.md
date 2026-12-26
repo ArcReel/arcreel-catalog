@@ -27,7 +27,7 @@ disable-model-invocation: true
 4. 读上一个已合并巡检 PR 的正文与评论。筛选条件与第 1 项一致，再要求 `merged_at` 不为空，取最新的那个：`gh api 'repos/ArcReel/arcreel-catalog/pulls?state=closed&per_page=30' --jq '[.[] | select(.head.ref | startswith("model-sweep/")) | select(.head.repo.full_name == "ArcReel/arcreel-catalog") | select(.merged_at != null)] | max_by(.merged_at) | .number'`。
    - 可信作者写的最新一份「待办」是本次的输入；接手时，接手 PR 里的「待办」同样是输入。日子已到的，本次处理；处理后仍未了结的，更新日期和理由后写回「待办」。没到的，原样抄进本次运行记录的「待办」。
    - 那次以及接手 PR 的运行记录里裁定「不改」的项，官方页面仍按第 2 步每次都读，用来判断有没有变化；信号与官方页面都没有变化的，沿用上次的结论，不必再深挖核实。
-5. 查已有 issue，避免重复开：ArcReel 中 open 的 `needs-triage`、`ready-for-agent`、`parked` issue，以及标题或正文提到 `arcreel-catalog` 的 open issue；本仓库的 open issue。open 或已关闭的 issue 里，可信作者给出的裁决都按裁决处理。
+5. 查已有 issue，避免重复开：ArcReel 中 open 的 `needs-triage`、`ready-for-agent`、`ready-for-human`、`parked` issue，以及标题或正文提到 `arcreel-catalog` 的 open issue；本仓库的 open issue。open 或已关闭的 issue 里，可信作者给出的裁决都按裁决处理。
 
 ## 2. 收集信号
 
