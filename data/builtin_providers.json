@@ -1405,26 +1405,6 @@
           "openai_chat"
         ],
         "default_agent_protocol": "anthropic"
-      },
-      {
-        "api_model_name": "k3",
-        "entry": "moonshot/kimi-k3",
-        "agent_protocols": [
-          "anthropic",
-          "openai_responses",
-          "openai_chat"
-        ],
-        "default_agent_protocol": "anthropic"
-      },
-      {
-        "api_model_name": "k3-256k",
-        "entry": "moonshot/kimi-k3-256k",
-        "agent_protocols": [
-          "anthropic",
-          "openai_responses",
-          "openai_chat"
-        ],
-        "default_agent_protocol": "anthropic"
       }
     ],
     "defaults": {
