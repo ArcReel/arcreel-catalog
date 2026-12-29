@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-29T11:56:00Z",
+  "dataset_version": "2026-12-29T11:56:51Z",
   "entries": [
     {
       "maker": "agnes",
@@ -23886,28 +23886,6 @@
         {
           "api_model_name": "k3.1-pro-highspeed",
           "entry": "moonshot/kimi-k3.1-pro-highspeed",
-          "agent_protocols": [
-            "anthropic",
-            "openai_responses",
-            "openai_chat"
-          ],
-          "default_agent_protocol": "anthropic",
-          "endpoint": "anthropic-messages"
-        },
-        {
-          "api_model_name": "k3",
-          "entry": "moonshot/kimi-k3",
-          "agent_protocols": [
-            "anthropic",
-            "openai_responses",
-            "openai_chat"
-          ],
-          "default_agent_protocol": "anthropic",
-          "endpoint": "anthropic-messages"
-        },
-        {
-          "api_model_name": "k3-256k",
-          "entry": "moonshot/kimi-k3-256k",
           "agent_protocols": [
             "anthropic",
             "openai_responses",
