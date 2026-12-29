@@ -39,8 +39,6 @@
   "google/gemini-helium": ["low", "medium", "high", "xhigh"],
   "moonshot/kimi-k2.7-code": [],
   "moonshot/kimi-k2.7-code-highspeed": [],
-  "moonshot/kimi-k3": ["low", "high", "max"],
-  "moonshot/kimi-k3.1-pro-highspeed": ["low", "high", "max"],
   "openai/gpt-3.5-turbo": [],
   "openai/gpt-4": [],
   "openai/gpt-4-turbo": [],

@@ -1320,6 +1320,18 @@
     ],
     "models": [
       {
+        "api_model_name": "kimi-k3.2-flash",
+        "entry": "moonshot/kimi-k3.2-flash",
+        "agent_protocols": [
+          "openai_chat"
+        ],
+        "default_agent_protocol": "openai_chat"
+      },
+      {
+        "api_model_name": "kimi-k3.1-pro-highspeed",
+        "entry": "moonshot/kimi-k3.1-pro-highspeed"
+      },
+      {
         "api_model_name": "kimi-k3.1-pro",
         "entry": "moonshot/kimi-k3.1-pro",
         "agent_protocols": [

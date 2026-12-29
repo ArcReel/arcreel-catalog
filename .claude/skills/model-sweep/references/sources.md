@@ -102,7 +102,7 @@
 
 - Anthropic：https://platform.claude.com/docs/en/about-claude/model-deprecations
 - DeepSeek：<https://api-docs.deepseek.com/updates>、<https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md>（中国区价格）
-- Moonshot（Kimi）：https://platform.kimi.com/docs/models.md 、https://platform.kimi.com/docs/pricing/chat.md
+- Moonshot（Kimi）：https://platform.kimi.com/docs/models.md 、[定价](https://platform.kimi.com/docs/pricing/chat)（Markdown 版表格为空，读取 HTML 中的型号和单价）
 - Kimi Code：https://www.kimi.com/code/docs/kimi-code/models.html 、https://www.kimi.com/code/docs/kimi-code/whats-new.html
 - 智谱：<https://docs.bigmodel.cn/cn/guide/start/model-overview>（没有独立的下线公告页，弃用信息写在各模型页）
 - 智谱 Coding Plan：https://docs.bigmodel.cn/cn/coding-plan/overview.md
