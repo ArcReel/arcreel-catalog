@@ -150,6 +150,7 @@
     "context_length": 1048576,
     "release_date": "2026-12-21",
     "facts": {
+      "reasoning_efforts": ["low", "medium", "high", "xhigh", "max"],
       "image_input": true
     },
     "price": {
