@@ -919,6 +919,12 @@
         "entry": "kuaishou/kling-v4-image-generation",
         "endpoint": "dashscope-kling-image",
         "min_app_version": "0.40.1"
+      },
+      {
+        "api_model_name": "kling/kling-v4.5-preview-video-generation",
+        "entry": "kuaishou/kling-4.5-preview",
+        "endpoint": "dashscope-kling-v45-video",
+        "min_app_version": "1.2.0"
       }
     ],
     "defaults": {
@@ -1049,6 +1055,12 @@
         "api_model_name": "kling-video-o1",
         "entry": "kuaishou/kling-video-o1",
         "endpoint": "kling-video-silent"
+      },
+      {
+        "api_model_name": "kling-4.5-preview",
+        "entry": "kuaishou/kling-4.5-preview",
+        "endpoint": "kling-video-model-path",
+        "min_app_version": "1.2.0"
       },
       {
         "api_model_name": "kling-4.0",

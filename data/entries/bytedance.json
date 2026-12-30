@@ -1118,7 +1118,17 @@
       "last_frame": true,
       "reference_audio": true,
       "max_reference_audio_count": 10,
-      "max_reference_audio_total_seconds": 30.0
+      "max_reference_audio_total_seconds": 30.0,
+      "draft": {
+        "resolutions": [
+          "480p"
+        ],
+        "upgrade_resolutions": [
+          "1080p",
+          "4k"
+        ],
+        "ttl_hours": 336
+      }
     },
     "price": {
       "currency": "CNY",
