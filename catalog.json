@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-30T01:26:43Z",
+  "dataset_version": "2026-12-30T01:34:36Z",
   "entries": [
     {
       "maker": "agnes",
@@ -11939,7 +11939,9 @@
         ],
         "max_output_tokens": 1048576
       },
-      "release_date": "2026-09-11"
+      "release_date": "2026-09-11",
+      "shutdown_date": "2027-01-12",
+      "successor": "moonshot/kimi-k3.2-flash"
     },
     {
       "maker": "moonshot",
@@ -23892,7 +23894,7 @@
         }
       ],
       "defaults": {
-        "text": "kimi-for-coding"
+        "text": "k3.2-flash"
       }
     },
     "xiaomi": {
