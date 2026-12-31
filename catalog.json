@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2026-12-31T01:26:40Z",
+  "dataset_version": "2026-12-31T01:37:26Z",
   "entries": [
     {
       "maker": "agnes",
@@ -1323,6 +1323,30 @@
     },
     {
       "maker": "alibaba",
+      "name": "qwen-audio-4-tts",
+      "media_type": "audio",
+      "display_name": "Qwen Audio 4 TTS",
+      "release_date": "2026-12-30",
+      "facts": {},
+      "price": {
+        "currency": "CNY",
+        "meters": [
+          {
+            "meter": "characters",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 1.4
+              }
+            ],
+            "cjk_double": true
+          }
+        ]
+      }
+    },
+    {
+      "maker": "alibaba",
       "name": "qwen-deep-research",
       "media_type": "text",
       "display_name": "Qwen Deep Research",
@@ -1558,6 +1582,25 @@
           "1728*2368"
         ],
         "max_reference_images": 3
+      }
+    },
+    {
+      "maker": "alibaba",
+      "name": "qwen-image-3.5",
+      "media_type": "image",
+      "display_name": "Qwen Image 3.5",
+      "release_date": "2026-12-30",
+      "facts": {
+        "text_to_image": true,
+        "image_to_image": true,
+        "resolutions": [
+          "2048*2048",
+          "2688*1536",
+          "1536*2688",
+          "2368*1728",
+          "1728*2368"
+        ],
+        "max_reference_images": 10
       }
     },
     {
@@ -23077,6 +23120,12 @@
           "min_app_version": "0.35.1"
         },
         {
+          "api_model_name": "qwen-image-3.5",
+          "entry": "alibaba/qwen-image-3.5",
+          "endpoint": "dashscope-qwen-image",
+          "min_app_version": "0.35.1"
+        },
+        {
           "api_model_name": "qwen-image-edit-plus",
           "entry": "alibaba/qwen-image-edit-plus",
           "endpoint": "dashscope-qwen-image-edit"
@@ -23178,6 +23227,12 @@
         {
           "api_model_name": "qwen-audio-3.1-tts-plus",
           "entry": "alibaba/qwen-audio-3.1-tts-plus",
+          "endpoint": "dashscope-speech-synthesizer",
+          "min_app_version": "0.35.1"
+        },
+        {
+          "api_model_name": "qwen-audio-4-tts",
+          "entry": "alibaba/qwen-audio-4-tts",
           "endpoint": "dashscope-speech-synthesizer",
           "min_app_version": "0.35.1"
         },
