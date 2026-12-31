@@ -1496,5 +1496,9 @@
     "defaults": {
       "text": "mimo-v2.6-pro"
     }
+  },
+  "breezeblue": {
+    "models": [],
+    "defaults": {}
   }
 }

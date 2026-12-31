@@ -1,0 +1,25 @@
+[
+  {
+    "maker": "breezeblue",
+    "name": "breeze-tts-2",
+    "media_type": "audio",
+    "display_name": "Breeze TTS 2",
+    "facts": {},
+    "price": {
+      "currency": "USD",
+      "meters": [
+        {
+          "meter": "characters",
+          "dims": [],
+          "rows": [
+            {
+              "when": {},
+              "price": 0.3
+            }
+          ],
+          "cjk_double": true
+        }
+      ]
+    }
+  }
+]
