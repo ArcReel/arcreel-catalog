@@ -1498,7 +1498,14 @@
     }
   },
   "breezeblue": {
-    "models": [],
-    "defaults": {}
+    "models": [
+      {
+        "api_model_name": "breeze-tts-2",
+        "entry": "breezeblue/breeze-tts-2"
+      }
+    ],
+    "defaults": {
+      "audio": "breeze-tts-2"
+    }
   }
 }
