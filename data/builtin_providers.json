@@ -773,6 +773,10 @@
         "entry": "alibaba/qwen-image-3.0-pro"
       },
       {
+        "api_model_name": "qwen-image-3.5",
+        "entry": "alibaba/qwen-image-3.5"
+      },
+      {
         "api_model_name": "qwen-image-edit-plus",
         "entry": "alibaba/qwen-image-edit-plus",
         "endpoint": "dashscope-qwen-image-edit"
@@ -861,6 +865,11 @@
       {
         "api_model_name": "qwen-audio-3.1-tts-plus",
         "entry": "alibaba/qwen-audio-3.1-tts-plus",
+        "endpoint": "dashscope-speech-synthesizer"
+      },
+      {
+        "api_model_name": "qwen-audio-4-tts",
+        "entry": "alibaba/qwen-audio-4-tts",
         "endpoint": "dashscope-speech-synthesizer"
       },
       {
