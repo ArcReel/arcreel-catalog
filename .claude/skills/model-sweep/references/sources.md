@@ -60,6 +60,7 @@
 - 模型下线：<https://help.aliyun.com/zh/model-studio/model-depreciation>（逐批公告在 <https://www.aliyun.com/notice/> 下）
 - 模型列表：https://help.aliyun.com/zh/model-studio/models
 - 新发布模型：https://help.aliyun.com/zh/model-studio/newly-released-models
+- 千问图像与语音接口：[图像生成与编辑](https://help.aliyun.com/zh/model-studio/qwen-image-generation-and-editing-api-reference)、[Qwen-Audio-TTS HTTP](https://help.aliyun.com/zh/model-studio/qwen-audio-tts-http-api)、[音色列表](https://help.aliyun.com/zh/model-studio/qwen-audio-tts-voice-list)
 - 第三方媒体接口：[PixVerse 文生视频](https://help.aliyun.com/zh/model-studio/pixverse-text-to-video-api-reference)、[PixVerse 图生视频](https://help.aliyun.com/zh/model-studio/pixverse-image-to-video-api-reference)、[PixVerse 参考生视频](https://help.aliyun.com/zh/model-studio/pixverse-reference-to-video-api-reference)、[Vidu 图像生成](https://help.aliyun.com/zh/model-studio/vidu-image-generation-api-reference)、[Vidu 图生视频](https://help.aliyun.com/zh/model-studio/vidu-image-to-video-api-reference)、[Vidu 参考生视频](https://help.aliyun.com/zh/model-studio/vidu-reference-to-video-api-reference)
 - 新媒体调用契约：[HappyWan 视频](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)、[Kling 图像生成](https://help.aliyun.com/zh/model-studio/kling-image-generation-api-reference)、[Kling 长图生成](https://help.aliyun.com/zh/model-studio/kling-long-image-generation-api-reference)
 - 定价：https://help.aliyun.com/zh/model-studio/model-pricing（WebFetch 会截断正文，用 `curl` 读原文）
