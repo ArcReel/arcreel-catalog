@@ -777,6 +777,11 @@
         "entry": "alibaba/qwen-image-3.5"
       },
       {
+        "api_model_name": "z-image-turbo",
+        "entry": "alibaba/z-image-turbo",
+        "endpoint": "dashscope-z-image"
+      },
+      {
         "api_model_name": "qwen-image-edit-plus",
         "entry": "alibaba/qwen-image-edit-plus",
         "endpoint": "dashscope-qwen-image-edit"
