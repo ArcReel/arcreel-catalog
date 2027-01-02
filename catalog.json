@@ -1,5 +1,5 @@
 {
-  "dataset_version": "2027-01-02T01:26:49Z",
+  "dataset_version": "2027-01-02T01:35:41Z",
   "entries": [
     {
       "maker": "agnes",
@@ -3373,6 +3373,68 @@
             "defaults": {
               "resolution": "720p"
             }
+          }
+        ]
+      }
+    },
+    {
+      "maker": "alibaba",
+      "name": "z-image-turbo",
+      "media_type": "image",
+      "display_name": "Z-Image-Turbo",
+      "release_date": "2025-12-18",
+      "facts": {
+        "text_to_image": true,
+        "image_to_image": false,
+        "resolutions": [
+          "1024*1024",
+          "832*1248",
+          "1248*832",
+          "864*1152",
+          "1152*864",
+          "896*1152",
+          "1152*896",
+          "720*1280",
+          "576*1344",
+          "1280*720",
+          "1344*576",
+          "1280*1280",
+          "1024*1536",
+          "1536*1024",
+          "1104*1472",
+          "1472*1104",
+          "1120*1440",
+          "1440*1120",
+          "864*1536",
+          "720*1680",
+          "1536*864",
+          "1680*720",
+          "1536*1536",
+          "1248*1872",
+          "1872*1248",
+          "1296*1728",
+          "1728*1296",
+          "1344*1728",
+          "1728*1344",
+          "1152*2048",
+          "864*2016",
+          "2048*1152",
+          "2016*864"
+        ],
+        "max_reference_images": 0
+      },
+      "price": {
+        "currency": "CNY",
+        "meters": [
+          {
+            "meter": "output_images",
+            "dims": [],
+            "rows": [
+              {
+                "when": {},
+                "price": 0.1
+              }
+            ]
           }
         ]
       }
@@ -23151,6 +23213,12 @@
           "entry": "alibaba/qwen-image-3.5",
           "endpoint": "dashscope-qwen-image",
           "min_app_version": "0.35.1"
+        },
+        {
+          "api_model_name": "z-image-turbo",
+          "entry": "alibaba/z-image-turbo",
+          "endpoint": "dashscope-z-image",
+          "min_app_version": "1.2.0"
         },
         {
           "api_model_name": "qwen-image-edit-plus",
